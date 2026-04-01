@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRẮC NGHIỆM KHÍ MÁU VÀ THĂNG BẰNG KIỀM TOAN - TEAMDRCAT</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+  }
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+body{font-family:'Inter',sans-serif;}
+.custom-scrollbar::-webkit-scrollbar{width:6px;}
+.custom-scrollbar::-webkit-scrollbar-track{background:#f1f1f1;}
+.custom-scrollbar::-webkit-scrollbar-thumb{background:#8b5cf6;border-radius:10px;} /* violet-500 */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover{background:#7c3aed;} /* violet-600 */
+.option-transition{transition:all 0.2s cubic-bezier(0.4,0,0.2,1);}
+html{scroll-behavior:smooth;}
+</style>
+</head>
+<body class="bg-violet-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div id="root"></div>
+
+<script type="text/template" id="quizData">
+TRẮC NGHIỆM HÓA SINH LÂM SÀNG
+KHÍ MÁU VÀ THĂNG BẰNG KIỀM - TOAN Y HÀ NỘI
+SOẠN BY DRCAT
+( Tài liệu được biên soạn dựa trên kiến thức chuẩn Y Hà Nội )
+
+Phần I: Nguyên Tắc Cơ Bản Của Sinh Lý Kiềm-Toan
+1.1 Các Khái Niệm: Acid, Base, pH và pK
+Câu 1. Theo định nghĩa của Brønsted-Lowry được trình bày trong tài liệu, một acid là gì?
+A. Chất có khả năng nhận ion H+
+B. Chất có khả năng sinh ra ion OH− trong dung dịch
+C. Chất có khả năng phân ly thành ion H+ trong dung dịch
+D. Chất có pK lớn hơn 9
+Đáp án: C
+Giải thích: Tài liệu định nghĩa rõ ràng: "Acid là chất có khả năng phân ly thành H+ trong dung dịch, vì vậy acid còn gọi là chất cho proton". Lựa chọn A mô tả một base. Lựa chọn B là một định nghĩa khác của base (theo Arrhenius). Lựa chọn D mô tả một base mạnh, không phải định nghĩa của acid.
+
+Câu 2. pH của một dung dịch được định nghĩa là:
+A. Logarit thập phân của nồng độ ion H+
+B. Logarit âm của nồng độ ion OH−
+C. Logarit âm của nồng độ ion H+
+D. Tỷ số giữa nồng độ ion H+ và OH−
+Đáp án: C
+Giải thích: pH là một thước đo độ acid hoặc kiềm của dung dịch. Theo định nghĩa trong tài liệu, pH=−log[H+], tức là logarit âm của nồng độ ion hydro. Điều này có nghĩa là khi nồng độ H+ tăng, pH sẽ giảm và ngược lại.
+
+Câu 3. Giá trị pK của một acid yếu có ý nghĩa gì?
+A. Là pH mà tại đó acid tồn tại hoàn toàn ở dạng không phân ly
+B. Là pH mà tại đó nồng độ dạng acid phân ly và không phân ly bằng nhau
+C. Là pH mà tại đó khả năng đệm của acid là yếu nhất
+D. Là hằng số luôn bằng 6.1 cho tất cả các hệ đệm
+Đáp án: B
+Giải thích: Tài liệu nêu rõ: "Tại pH bằng pK, dạng acid phân ly và không phân ly có nồng độ tương đương". Đây là điểm mà hệ đệm có khả năng chống lại sự thay đổi pH hiệu quả nhất khi thêm cả acid và base, vì có sẵn cả hai dạng để phản ứng.
+
+Câu 4. Một acid được coi là acid mạnh khi:
+A. Có pK trên 9
+B. Có pK dưới 3
+C. Có pK bằng 7
+D. Có khả năng nhận nhiều proton
+Đáp án: B
+Giải thích: Mức độ mạnh yếu của một acid được xác định bởi khả năng phân ly của nó, thể hiện qua hằng số phân ly K và pK (pK=−logK). Một acid mạnh phân ly gần như hoàn toàn trong dung dịch, có hằng số K lớn và do đó có pK nhỏ. Tài liệu quy ước "Acid mạnh có pK dưới 3".
+
+Câu 5. Khi pH của môi trường lớn hơn pK của một acid yếu, dạng nào của acid sẽ chiếm ưu thế?
+A. Dạng không phân ly (HA)
+B. Dạng phân ly (base liên hợp, A−)
+C. Cả hai dạng có nồng độ bằng nhau
+D. Dạng khí (CO2​)
+Đáp án: B
+Giải thích: Theo nguyên lý Le Chatelier và phương trình Henderson-Hasselbalch, khi pH môi trường tăng (môi trường trở nên kiềm hơn), cân bằng HA↔H++A− sẽ dịch chuyển sang phải để tạo ra nhiều H+ hơn nhằm chống lại sự thay đổi đó. Do đó, nồng độ của base liên hợp (A−) sẽ tăng lên và chiếm ưu thế.
+
+Câu 6. Khoảng pH sinh lý bình thường của dịch ngoại bào trong cơ thể người là:
+A. 7.0 - 7.2
+B. 7.25 - 7.35
+C. 7.34 - 7.44
+D. 7.45 - 7.55
+Đáp án: C
+Giải thích: Việc duy trì pH trong một khoảng rất hẹp là cực kỳ quan trọng cho hoạt động của các enzyme và các quá trình chuyển hóa. Tài liệu xác định nồng độ H+ bình thường trong dịch ngoại bào là 36-44 nmol/L, tương ứng với khoảng pH từ 7.34 đến 7.44. Bất kỳ sự thay đổi nào ra ngoài khoảng này đều là tình trạng bệnh lý.
+
+Câu 7. Trong các hệ đệm sinh lý được liệt kê, hệ nào có giá trị pK gần với pH sinh lý (7.4) nhất, cho thấy hiệu quả đệm hóa học cao nhất?
+A. Bicarbonat (pK=6.1)
+B. Phosphat (pK=6.8)
+C. Hemoglobin (pK=7.2)
+D. Protein huyết tương
+Đáp án: C
+Giải thích: Một hệ đệm hoạt động hiệu quả nhất khi pH của môi trường gần bằng pK của nó. So sánh các giá trị pK được cung cấp: Bicarbonat (6.1), Phosphat (6.8), và Hemoglobin (7.2). Rõ ràng, pK của Hemoglobin (7.2) là gần nhất với pH sinh lý 7.4, làm cho nó trở thành một hệ đệm rất hiệu quả về mặt hóa học trong máu.
+
+Câu 8. Một dung dịch đệm có khả năng hoạt động hiệu quả nhất trong khoảng pH nào so với pK của nó?
+A. Trong vòng ±0.5 đơn vị pH của pK
+B. Trong vòng ±1 đơn vị pH của pK
+C. Trong vòng ±2 đơn vị pH của pK
+D. Chỉ tại pH bằng đúng pK
+Đáp án: C
+Giải thích: Mặc dù khả năng đệm là tối đa khi pH = pK, một hệ đệm vẫn có thể hoạt động hiệu quả trong một khoảng pH nhất định. Tài liệu nêu rằng: "Dung dịch đệm hoạt động hiệu quả nhất chống lại sự thay đổi pH khi pH trong vòng ±2 đơn vị pH của pK".
+
+Câu 9. Khi một acid HA hòa tan trong nước và phân ly thành H+ và A−, A− được gọi là gì?
+A. Acid liên hợp
+B. Muối của acid
+C. Base liên hợp
+D. Chất lưỡng tính
+Đáp án: C
+Giải thích: Theo định nghĩa, khi một acid (HA) cho đi một proton (H+), phần còn lại (A−) có khả năng nhận lại proton đó. Chất có khả năng nhận proton được định nghĩa là một base. Do đó, A− được gọi là base liên hợp của acid HA.
+
+Câu 10. Ví dụ nào sau đây minh họa rõ nhất hiệu quả của hệ thống đệm trong máu?
+A. Thêm 1 giọt HCl vào 100 ml nước cất làm pH giảm từ 7.35 xuống 7.0
+B. Cần thêm 25 ml HCl 0.05 mol/L vào 100 ml máu để pH giảm từ 7.35 xuống 7.0
+C. pH máu luôn hằng định ở 7.4 bất kể tình trạng bệnh lý
+D. Phổi có thể đào thải 20 mol carbonic mỗi ngày
+Đáp án: B
+Giải thích: Tài liệu của Weisberg được trích dẫn để minh họa sức mạnh của hệ đệm máu. Trong khi một lượng rất nhỏ acid đã làm thay đổi đáng kể pH của nước, cần một lượng acid lớn hơn rất nhiều (gấp 500 lần về thể tích dung dịch HCl) để gây ra sự thay đổi pH tương tự trong máu. Điều này cho thấy khả năng chống lại sự thay đổi pH của máu là rất lớn.
+
+Câu 11. Nồng độ ion H+ trong nước tinh khiết ở trạng thái cân bằng là bao nhiêu?
+A. 10−14 mol/L
+B. 10−7 mol/L
+C. 10−1 mol/L
+D. 0 mol/L
+Đáp án: B
+Giải thích: Nước tinh khiết tự phân ly một phần nhỏ thành ion H+ và OH−. Ở trạng thái cân bằng và nhiệt độ tiêu chuẩn, nồng độ của cả hai ion này bằng nhau và bằng 10−7 mol/L. Do đó, pH của nước tinh khiết là −log(10−7)=7.
+
+Câu 12. Điều gì xảy ra khi thêm một base mạnh vào dung dịch đệm bicarbonat (H2​CO3​/HCO3−​)?
+A. HCO3−​ sẽ kết hợp với base
+B. H2​CO3​ sẽ phản ứng với base để tạo ra HCO3−​ và nước
+C. pH của dung dịch sẽ tăng mạnh
+D. Nồng độ H2​CO3​ sẽ tăng lên
+Đáp án: B
+Giải thích: Thành phần acid của hệ đệm, H2​CO3​, sẽ phản ứng để trung hòa base được thêm vào (ví dụ OH−). Phản ứng là: H2​CO3​+OH−→HCO3−​+H2​O. Quá trình này tiêu thụ acid yếu và tạo ra base yếu, do đó làm giảm thiểu sự thay đổi pH của dung dịch.
+
+1.2 Phương Trình Henderson-Hasselbalch và Các Hệ Đệm
+Câu 13. Phương trình Henderson-Hasselbalch mô tả mối quan hệ nào sau đây?
+A. Mối quan hệ giữa pH, pK và tỷ lệ nồng độ của base liên hợp trên acid
+B. Mối quan hệ giữa áp lực riêng phần của oxy và độ bão hòa hemoglobin
+C. Mối quan hệ giữa điện thế màng và nồng độ ion
+D. Mối quan hệ giữa khoảng trống anion và nồng độ clo máu
+Đáp án: A
+Giải thích: Phương trình Henderson-Hasselbalch là công cụ toán học cơ bản để hiểu về dung dịch đệm. Nó được biểu diễn là pH=pK+log([A−]/[HA]), trong đó [A−] là nồng độ base liên hợp và [HA] là nồng độ acid. Phương trình này là nền tảng để phân tích các rối loạn thăng bằng kiềm-toan.
+
+Câu 14. Trong bối cảnh lâm sàng, phương trình Henderson-Hasselbalch cho hệ đệm bicarbonat liên kết hai cơ quan nào với pH máu?
+A. Gan và Tim
+B. Phổi và Thận
+C. Não và Tuyến thượng thận
+D. Hồng cầu và Huyết tương
+Đáp án: B
+Giải thích: Phương trình có thể được viết dưới dạng pH ∝ [HCO3−​]/pCO2​. Tài liệu nhấn mạnh rằng tử số, [HCO3−​], đại diện cho thành phần chuyển hóa và được điều hòa chủ yếu bởi thận. Mẫu số, pCO2​, đại diện cho thành phần hô hấp và được điều hòa bởi phổi. Do đó, phương trình này liên kết trực tiếp chức năng của phổi và thận với việc duy trì pH máu.
+
+Câu 15. Mặc dù có pK là 6.1, khá xa so với pH sinh lý 7.4, hệ đệm bicarbonat vẫn là hệ đệm quan trọng nhất trong dịch ngoại bào. Lý do chính là gì?
+A. Nồng độ bicarbonat trong máu rất cao
+B. Nó là một hệ đệm "mở", với các thành phần được điều hòa độc lập bởi phổi và thận
+C. Nó có khả năng đệm cho cả acid bay hơi và không bay hơi
+D. pK của nó có thể thay đổi để phù hợp với pH máu
+Đáp án: B
+Giải thích: Đây là một điểm cốt lõi. Hiệu quả của hệ bicarbonat không nằm ở khả năng đệm hóa học (vốn không tối ưu do pK=6.1), mà ở khả năng điều hòa sinh lý. Phổi có thể nhanh chóng thay đổi pCO2​ (mẫu số) và thận có thể từ từ điều chỉnh [HCO3−​] (tử số). Việc các thành phần của hệ đệm có thể được kiểm soát và thải ra khỏi cơ thể làm cho nó trở thành một hệ thống "mở" và cực kỳ mạnh mẽ.
+
+Câu 16. Hệ đệm protein trong huyết tương, đặc biệt là albumin, có khả năng đệm là nhờ vào nhóm chức nào?
+A. Nhóm carboxyl (-COOH)
+B. Nhóm amino (-NH2​)
+C. Nhóm imidazol của histidin
+D. Nhóm sulfhydryl (-SH) của cystein
+Đáp án: C
+Giải thích: Mặc dù các nhóm carboxyl và amino cũng có thể tham gia đệm, tài liệu đặc biệt nhấn mạnh "nhóm imidazol của histidin cũng là hệ đệm quan trọng trong huyết tương". Nhóm imidazol có pK khoảng 6.0-7.0, rất gần với pH sinh lý, làm cho nó trở thành một nhóm chức đệm hiệu quả trên các phân tử protein như albumin và hemoglobin.
+
+Câu 17. Hệ đệm phosphat (HPO42−​/H2​PO4−​) đóng vai trò quan trọng nhất ở đâu?
+A. Chỉ trong huyết tương
+B. Trong dịch kẽ
+C. Trong dịch nội bào và trong dịch lọc nước tiểu
+D. Trong khoang màng phổi
+Đáp án: C
+Giải thích: Nồng độ phosphat trong huyết tương tương đối thấp, nên vai trò đệm của nó ở đây không lớn bằng bicarbonat hay protein. Tuy nhiên, nồng độ phosphat cao hơn nhiều bên trong tế bào, làm cho nó trở thành một hệ đệm nội bào quan trọng. Ngoài ra, nó đóng vai trò then chốt trong việc bài tiết acid qua nước tiểu (dưới dạng acid định chuẩn được).
+
+Câu 18. Vai trò đệm của hemoglobin (Hb) liên quan chặt chẽ đến quá trình nào?
+A. Tổng hợp protein
+B. Vận chuyển và giải phóng oxy
+C. Ly giải hồng cầu
+D. Trao đổi ion natri và kali
+Đáp án: B
+Giải thích: Hemoglobin là một phân tử đặc biệt. Khả năng gắn H+ của nó thay đổi tùy thuộc vào trạng thái oxy hóa. Deoxyhemoglobin (HHb) là một base mạnh hơn oxyhemoglobin (HbO2​). Tại mô, khi Hb giải phóng O2​ để trở thành HHb, nó dễ dàng nhận H+ sinh ra từ phản ứng CO2​+H2​O→H2​CO3​→H++HCO3−​. Ngược lại, tại phổi, khi Hb gắn O2​, nó giải phóng H+, giúp chuyển HCO3−​ trở lại thành CO2​ để thở ra. Đây là một cơ chế phối hợp hoàn hảo.
+
+Câu 19. Hiện tượng "dịch chuyển clorua" (chloride shift) xảy ra tại màng tế bào hồng cầu nhằm mục đích gì?
+A. Vận chuyển oxy vào hồng cầu
+B. Đảm bảo cân bằng điện tích khi HCO3−​ di chuyển ra khỏi hồng cầu
+C. Kích hoạt enzyme carbonic anhydrase
+D. Cung cấp năng lượng cho hồng cầu
+Đáp án: B
+Giải thích: Tại các mô ngoại vi, CO2​ khuếch tán vào hồng cầu và được chuyển thành HCO3−​ và H+. Nồng độ HCO3−​ trong hồng cầu tăng cao và khuếch tán ra ngoài huyết tương theo gradient nồng độ. Vì HCO3−​ mang điện tích âm, để duy trì sự trung hòa về điện, một ion âm khác là Clorua (Cl−) sẽ di chuyển từ huyết tương vào trong hồng cầu. Quá trình này được gọi là dịch chuyển clorua.
+
+Câu 20. Enzyme Carbonic Anhydrase có vai trò gì trong hệ đệm bicarbonat?
+A. Xúc tác cho phản ứng phân ly của H2​CO3​ thành H+ và HCO3−​
+B. Xúc tác cho phản ứng kết hợp của CO2​ và H2​O để tạo thành H2​CO3​
+C. Vận chuyển CO2​ qua màng tế bào
+D. Ức chế sự hình thành acid carbonic
+Đáp án: B
+Giải thích: Phản ứng CO2​+H2​O↔H2​CO3​ xảy ra rất chậm trong huyết tương. Tuy nhiên, bên trong hồng cầu và tế bào ống thận, enzyme carbonic anhydrase tăng tốc độ phản ứng này lên hàng nghìn lần, cho phép vận chuyển và điều hòa CO2​ một cách cực kỳ hiệu quả.
+
+Câu 21. Theo phương trình Henderson-Hasselbalch, nếu tỷ số [HCO3−​]/pCO2​ tăng lên, điều gì sẽ xảy ra với pH máu?
+A. Giảm
+B. Tăng
+C. Không đổi
+D. Trở nên không xác định được
+Đáp án: B
+Giải thích: pH tỷ lệ thuận với logarit của tỷ số [HCO3−​]/pCO2​. Do đó, nếu tử số (HCO3−​) tăng hoặc mẫu số (pCO2​) giảm, làm cho tỷ số này tăng lên, thì logarit của nó cũng tăng, dẫn đến pH tăng (nhiễm kiềm).
+
+Câu 22. Trong một tình trạng nhiễm acid chuyển hóa, cơ thể bù trừ bằng cách nào để cố gắng đưa tỷ số [HCO3−​]/pCO2​ về gần bình thường?
+A. Thận tăng tái hấp thu HCO3−​
+B. Phổi tăng thông khí để giảm pCO2​
+C. Phổi giảm thông khí để tăng pCO2​
+D. Thận tăng bài tiết HCO3−​
+Đáp án: B
+Giải thích: Trong nhiễm acid chuyển hóa, nguyên nhân chính là sự sụt giảm [HCO3−​] (tử số). Để bù trừ và đưa tỷ số về gần mức bình thường nhằm ổn định pH, cơ thể sẽ cố gắng làm giảm mẫu số. Phổi thực hiện điều này bằng cách tăng thông khí (thở nhanh và sâu) để thải thêm CO2​, làm giảm pCO2​ trong máu.
+
+Câu 23. Phần lớn protein trong máu ở pH sinh lý tích điện âm, điều này cho phép chúng hoạt động như một hệ đệm bằng cách nào?
+A. Giải phóng ion H+
+B. Nhận ion H+
+C. Kết hợp với ion HCO3−​
+D. Đẩy ion Cl− ra khỏi tế bào
+Đáp án: B
+Giải thích: Vì các protein này mang điện tích âm, chúng có thể hút và kết hợp với các ion hydro mang điện tích dương (H+). Bằng cách "bắt giữ" các ion H+ tự do, chúng ngăn không cho các ion này làm giảm pH của máu, do đó hoạt động như một base (chất nhận proton) trong hệ thống đệm.
+
+Câu 24. Hệ đệm nào sau đây phản ứng gần như tức thời với sự thay đổi nồng độ H+ trong máu?
+A. Hệ đệm thận
+B. Hệ đệm bicarbonat và hemoglobin
+C. Hệ đệm xương
+D. Hệ đệm hô hấp
+Đáp án: B
+Giải thích: Các hệ đệm hóa học trong máu, bao gồm bicarbonat, hemoglobin, và protein, phản ứng ngay lập tức trong vòng vài giây đến vài phút để trung hòa acid hoặc base. Hệ đệm hô hấp (thay đổi thông khí) mất vài phút đến vài giờ. Hệ đệm thận là cơ chế mạnh mẽ nhất nhưng cũng chậm nhất, cần từ vài giờ đến vài ngày để phát huy tác dụng tối đa.
+
+Câu 25. Tỷ lệ bình thường giữa nồng độ HCO3−​ và H2​CO3​ trong máu để duy trì pH ở 7.4 là bao nhiêu, biết pK của hệ là 6.1?
+A. 1/1
+B. 10/1
+C. 20/1
+D. 1/20
+Đáp án: C
+Giải thích: Áp dụng phương trình Henderson-Hasselbalch: 7.4=6.1+log([HCO3−​]/[H2​CO3​]). Suy ra log([HCO3−​]/[H2​CO3​])=7.4−6.1=1.3. Lấy antilog (10 mũ), ta có [HCO3−​]/[H2​CO3​]=101.3≈20. Do đó, tỷ lệ 20/1 là cần thiết để duy trì pH sinh lý.
+
+Phần II: Điều Hòa Hệ Thống và Trao Đổi Khí
+2.1 Điều Hòa Bởi Phổi và Thận
+Câu 26. Cơ chế chính mà phổi điều hòa thăng bằng kiềm-toan là gì?
+A. Tăng hoặc giảm tái hấp thu bicarbonat
+B. Tăng hoặc giảm bài tiết ion amon
+C. Giữ lại hoặc đào thải CO2​ qua thay đổi thông khí
+D. Chuyển hóa acid lactic thành glucose
+Đáp án: C
+Giải thích: Phổi là cơ quan điều hòa thành phần hô hấp của thăng bằng kiềm-toan. Bằng cách thay đổi tốc độ và độ sâu của nhịp thở (thông khí), phổi có thể nhanh chóng điều chỉnh áp lực riêng phần của CO2​ (pCO2​) trong máu động mạch, từ đó ảnh hưởng đến nồng độ acid carbonic và pH máu.
+
+Câu 27. So với cơ chế điều hòa của phổi, cơ chế điều hòa của thận có đặc điểm gì?
+A. Nhanh hơn nhưng yếu hơn
+B. Chậm hơn nhưng mạnh mẽ và hiệu quả hơn trong việc điều chỉnh lâu dài
+C. Chỉ hoạt động trong tình trạng nhiễm kiềm
+D. Chủ yếu điều hòa pCO2​
+Đáp án: B
+Giải thích: Phổi phản ứng trong vài phút, nhưng thận cần từ 2 đến 4 ngày để đạt được hiệu quả bù trừ tối đa. Tuy nhiên, thận có khả năng điều chỉnh trực tiếp nồng độ bicarbonat và bài tiết lượng lớn acid cố định, làm cho nó trở thành cơ quan điều hòa cuối cùng và mạnh mẽ nhất để khôi phục và duy trì sự cân bằng lâu dài.
+
+Câu 28. Tại ống lượn gần của thận, phần lớn bicarbonat (HCO3−​) trong dịch lọc được tái hấp thu vào máu dưới dạng nào?
+A. Vận chuyển trực tiếp HCO3−​ qua kênh đặc hiệu
+B. Khuếch tán CO2​ vào tế bào ống thận, sau đó tái tạo lại HCO3−​
+C. Trao đổi với ion Cl−
+D. Kết hợp với ion amon (NH4+​)
+Đáp án: B
+Giải thích: Quá trình tái hấp thu HCO3−​ là một quá trình gián tiếp. Đầu tiên, H+ được bài tiết từ tế bào ống thận vào dịch lọc, kết hợp với HCO3−​ tạo thành H2​CO3​. Dưới tác dụng của carbonic anhydrase trên bề mặt tế bào, H2​CO3​ phân ly thành CO2​ và nước. CO2​ dễ dàng khuếch tán vào trong tế bào ống thận, tại đây nó được chuyển ngược lại thành H2​CO3​ rồi thành H+ và HCO3−​. HCO3−​ sau đó được vận chuyển vào máu.
+
+Câu 29. Trong tình trạng nhiễm acid mạn tính, thận tăng cường bài tiết acid chủ yếu bằng cách nào?
+A. Tăng bài tiết ion H+ tự do
+B. Giảm tái hấp thu natri
+C. Tăng sản xuất và bài tiết amon (NH4+​)
+D. Tăng lọc cầu thận
+Đáp án: C
+Giải thích: pH tối thiểu của nước tiểu là khoảng 4.5, giới hạn lượng H+ tự do có thể được bài tiết. Do đó, cơ thể phải "đệm" các ion H+ trong nước tiểu. Cơ chế quan trọng nhất để làm điều này là kết hợp H+ với amoniac (NH3​) để tạo thành ion amon (NH4+​). Trong tình trạng nhiễm acid, các tế bào ống thận tăng cường chuyển hóa glutamin để tạo ra nhiều NH3​ hơn, từ đó tăng khả năng bài tiết acid.
+
+Câu 30. Một bệnh nhân bị bệnh phổi tắc nghẽn mạn tính (COPD) có tình trạng ứ CO2​ kéo dài. Kết quả khí máu nào sau đây được mong đợi nhất?
+A. pH giảm, pCO2​ tăng, HCO3−​ bình thường
+B. pH bình thường, pCO2​ tăng, HCO3−​ tăng cao
+C. pH tăng, pCO2​ giảm, HCO3−​ giảm
+D. pH giảm, pCO2​ bình thường, HCO3−​ giảm
+Đáp án: B
+Giải thích: Tình trạng ứ CO2​ kéo dài là một trường hợp nhiễm acid hô hấp mạn tính. Phổi không thể thải CO2​ hiệu quả, làm pCO2​ tăng. Để bù trừ, thận sẽ có thời gian (vài ngày) để tăng cường giữ lại bicarbonat (HCO3−​). Sự gia tăng HCO3−​ này sẽ đưa tỷ số HCO3−​/pCO2​ về gần mức bình thường, do đó pH có thể gần như bình thường hoặc chỉ giảm nhẹ, mặc dù pCO2​ và HCO3−​ đều tăng cao.
+
+Câu 31. Thuốc ức chế carbonic anhydrase (ví dụ: acetazolamide) gây ra loại rối loạn kiềm-toan nào?
+A. Nhiễm acid chuyển hóa
+B. Nhiễm kiềm chuyển hóa
+C. Nhiễm acid hô hấp
+D. Nhiễm kiềm hô hấp
+Đáp án: A
+Giải thích: Carbonic anhydrase rất cần thiết cho việc tái hấp thu bicarbonat ở ống lượn gần. Khi enzyme này bị ức chế, thận không thể tái hấp thu HCO3−​ hiệu quả, dẫn đến mất HCO3−​ qua nước tiểu. Mất base (bicarbonat) sẽ dẫn đến tình trạng nhiễm acid chuyển hóa.
+
+Câu 32. Lượng acid không bay hơi (fixed acids) mà cơ thể tạo ra và cần được thận đào thải mỗi ngày là khoảng bao nhiêu?
+A. 1-2 mmol
+B. 50-100 mmol
+C. 500-1000 mmol
+D. 20 mol
+Đáp án: B
+Giải thích: Hàng ngày, quá trình chuyển hóa protein (tạo acid sulfuric) và phospholipid (tạo acid phosphoric) tạo ra một lượng acid không bay hơi. Những acid này không thể được thải qua phổi mà phải được đào thải bởi thận. Tài liệu cho biết lượng này vào khoảng 50-100 mmol mỗi ngày. Lượng 20 mol là lượng CO2​ (acid bay hơi) được thải qua phổi.
+
+Câu 33. Trong quá trình bù trừ của thận cho tình trạng nhiễm acid hô hấp, ion nào sau đây thường giảm trong máu?
+A. Natri (Na+)
+B. Kali (K+)
+C. Clorua (Cl−)
+D. Calci (Ca2+)
+Đáp án: C
+Giải thích: Để bù cho tình trạng ứ CO2​, thận tăng cường tái hấp thu bicarbonat (HCO3−​), một anion. Để duy trì cân bằng điện tích, thận phải tăng bài tiết một anion khác, thường là clorua (Cl−). Do đó, trong nhiễm acid hô hấp mạn tính có bù trừ của thận, nồng độ HCO3−​ máu sẽ tăng và nồng độ Cl− máu sẽ giảm.
+
+Câu 34. Điều gì xảy ra với hoạt động của thận khi cơ thể bị nhiễm kiềm chuyển hóa?
+A. Tăng tái hấp thu HCO3−​
+B. Tăng bài tiết H+
+C. Tăng bài tiết HCO3−​
+D. Tăng sản xuất amon
+Đáp án: C
+Giải thích: Khi có dư thừa bicarbonat trong máu (nhiễm kiềm), thận sẽ phản ứng bằng cách giảm tái hấp thu và tăng bài tiết HCO3−​ qua nước tiểu. Điều này giúp làm giảm nồng độ HCO3−​ trong máu, đưa pH về gần mức bình thường. Nước tiểu trong trường hợp này thường có tính kiềm.
+
+Câu 35. Một người leo lên vùng núi cao, nơi áp suất oxy thấp. Phản ứng sinh lý ban đầu của hệ hô hấp là gì và nó dẫn đến rối loạn kiềm-toan nào?
+A. Giảm thông khí, gây nhiễm acid hô hấp
+B. Tăng thông khí, gây nhiễm kiềm hô hấp
+C. Tăng thông khí, gây nhiễm acid chuyển hóa
+D. Không thay đổi thông khí, không gây rối loạn
+Đáp án: B
+Giải thích: Tình trạng thiếu oxy ở vùng cao sẽ kích thích các thụ thể hóa học, làm tăng tốc độ và độ sâu của nhịp thở (tăng thông khí) để cố gắng lấy được nhiều oxy hơn. Việc tăng thông khí này làm thải ra một lượng lớn CO2​, dẫn đến giảm pCO2​ máu và gây ra tình trạng nhiễm kiềm hô hấp.
+
+Câu 36. Vai trò của glutamin trong chức năng thận khi bị nhiễm acid là gì?
+A. Cung cấp năng lượng cho tế bào ống thận
+B. Là nguồn chính để sản xuất amoniac (NH3​) cho việc đệm H+
+C. Tăng cường tái hấp thu bicarbonat
+D. Ức chế bài tiết kali
+Đáp án: B
+Giải thích: Tế bào ống thận có khả năng chuyển hóa acid amin glutamin thành hai ion amon (NH4+​) và hai ion bicarbonat (HCO3−​). Trong tình trạng nhiễm acid, quá trình này được tăng cường. NH4+​ được bài tiết vào nước tiểu để thải acid, trong khi HCO3−​ mới được tạo ra sẽ được đưa vào máu để trung hòa acid, giúp bù trừ hiệu quả.
+
+Câu 37. Tại sao nói "sự tương tác của phổi và hệ đệm bicarbonat làm cho nồng độ H+ máu chỉ thay đổi rất ít giữa máu động mạch và tĩnh mạch"?
+A. Vì máu tĩnh mạch không chứa CO2​
+B. Vì hemoglobin trong máu tĩnh mạch đệm hết lượng H+ sinh ra từ CO2​
+C. Vì thận ngay lập tức bài tiết lượng acid dư thừa
+D. Vì CO2​ được vận chuyển chủ yếu ở dạng hòa tan
+Đáp án: B
+Giải thích: Tại mô, khi CO2​ đi vào máu và tạo ra H+, hemoglobin vừa giải phóng oxy (trở thành deoxyhemoglobin) sẽ ngay lập tức nhận lấy ion H+ này (HHb). Quá trình này có hiệu quả cao đến mức mặc dù máu tĩnh mạch chứa nhiều CO2​ hơn, pH của nó chỉ thấp hơn một chút so với máu động mạch (ví dụ 7.36 so với 7.40). Đây là sự phối hợp hoàn hảo giữa hai hệ đệm lớn.
+
+Câu 38. Một bệnh nhân bị suy thận mạn nặng. Anh ta có nguy cơ cao bị loại rối loạn kiềm-toan nào?
+A. Nhiễm kiềm chuyển hóa do không thải được base
+B. Nhiễm acid hô hấp do thận không điều hòa được hô hấp
+C. Nhiễm acid chuyển hóa do không thải được acid cố định
+D. Nhiễm kiềm hô hấp do suy thận gây tăng thông khí
+Đáp án: C
+Giải thích: Thận là cơ quan duy nhất có thể đào thải các acid không bay hơi (acid cố định) sinh ra từ chuyển hóa. Khi chức năng thận suy giảm nặng, các acid này (như acid sulfuric, phosphoric) sẽ tích tụ trong máu. Đồng thời, khả năng tái hấp thu bicarbonat và tạo bicarbonat mới cũng giảm. Cả hai cơ chế này đều dẫn đến tình trạng nhiễm acid chuyển hóa.
+
+Câu 39. Trong điều kiện bình thường, phần lớn CO2​ được vận chuyển trong máu từ mô về phổi dưới dạng nào?
+A. CO2​ hòa tan trong huyết tương
+B. Hợp chất carbamin (gắn với protein và Hb)
+C. Ion bicarbonat (HCO3−​)
+D. Acid carbonic (H2​CO3​)
+Đáp án: C
+Giải thích: Chỉ một phần nhỏ CO2​ hòa tan trong huyết tương hoặc gắn với hemoglobin. Phần lớn (khoảng 70-90%) CO2​ sau khi khuếch tán vào hồng cầu sẽ được chuyển hóa thành acid carbonic rồi thành ion bicarbonat. Ion bicarbonat sau đó di chuyển ra huyết tương và được vận chuyển về phổi.
+
+Câu 40. Quá trình trao đổi Na+/H+ ở tế bào ống thận có vai trò quan trọng trong việc:
+A. Bài tiết kali
+B. Tái hấp thu glucose
+C. Bài tiết H+ vào dịch lọc để khởi đầu quá trình tái hấp thu HCO3−​
+D. Điều hòa áp suất thẩm thấu
+Đáp án: C
+Giải thích: Đây là bước đầu tiên và then chốt trong cơ chế tái hấp thu bicarbonat. Tế bào ống thận bơm H+ ra lòng ống để đổi lấy Na+ đi vào tế bào. Ion H+ này sau đó sẽ kết hợp với HCO3−​ trong dịch lọc, khởi động chuỗi phản ứng dẫn đến việc tái hấp thu gián tiếp HCO3−​.
+
+Câu 41. Một bệnh nhân bị nôn ói kéo dài sẽ mất dịch vị chứa nhiều HCl. Điều này sẽ dẫn đến loại rối loạn kiềm-toan nào?
+A. Nhiễm acid chuyển hóa do mất nước
+B. Nhiễm kiềm chuyển hóa do mất ion H+
+C. Nhiễm acid hô hấp do ức chế trung tâm hô hấp
+D. Nhiễm kiềm hô hấp do đau
+Đáp án: B
+Giải thích: Mất acid clohydric (HCl) từ dạ dày tương đương với việc mất một lượng lớn ion H+ ra khỏi cơ thể. Việc mất acid này sẽ làm cho cơ thể trở nên tương đối kiềm hơn, dẫn đến tình trạng nhiễm kiềm chuyển hóa.
+
+Câu 42. Một bệnh nhân được thở máy với tần số và thể tích khí lưu thông quá cao (tăng thông khí quá mức). Kết quả khí máu động mạch có khả năng nhất là:
+A. pH giảm, pCO2​ tăng
+B. pH tăng, pCO2​ giảm
+C. pH bình thường, pCO2​ bình thường
+D. pH tăng, pCO2​ tăng
+Đáp án: B
+Giải thích: Tăng thông khí quá mức sẽ làm bệnh nhân thải ra quá nhiều CO2​. Điều này làm giảm pCO2​ trong máu động mạch, dẫn đến giảm acid carbonic và làm tăng pH máu, gây ra tình trạng nhiễm kiềm hô hấp do điều trị .
+
+2.2 Vận Chuyển Oxy và Đường Cong Phân Ly Hemoglobin-Oxy
+Câu 44. Để đảm bảo cung cấp đủ oxy cho mô, yếu tố nào sau đây KHÔNG phải là điều kiện cần thiết được liệt kê trong tài liệu?
+A. Lượng hemoglobin thích hợp
+B. Áp lực oxy khí quyển thích hợp
+C. Tăng nồng độ 2,3-diphosphoglycerat (2,3-DPG)
+D. Cung lượng tim thích đáng
+Đáp án: C
+Giải thích: Tài liệu liệt kê 7 điều kiện cần thiết để cung cấp đủ oxy cho mô. Tăng 2,3-DPG là một yếu tố ảnh hưởng đến ái lực của Hb với oxy (làm giảm ái lực, giúp giải phóng oxy), chứ không phải là một điều kiện tiên quyết ban đầu như áp lực oxy, thông khí, lượng Hb hay cung lượng tim.
+
+Câu 45. Theo định luật Dalton, nếu khí áp tại mực nước biển là 760 mmHg và không khí chứa 20.93% oxy, áp lực riêng phần của oxy trong không khí khô là bao nhiêu?
+A. 149 mmHg
+B. 159 mmHg
+C. 110 mmHg
+D. 760 mmHg
+Đáp án: B
+Giải thích: Áp lực riêng phần của một khí bằng phần trăm của khí đó nhân với áp suất toàn phần. Do đó, pO2​=760 mmHg×20.93%≈159 mmHg. Giá trị 149 mmHg là áp lực oxy trong khí hít vào đã được làm ẩm và bão hòa hơi nước trong cơ thể, sau khi đã trừ đi áp lực hơi nước (47 mmHg).
+
+Câu 46. Yếu tố nào sau đây làm giảm sự khuếch tán oxy từ phế nang vào máu bằng cách làm tăng khoảng cách khuếch tán?
+A. Khí phế thũng (emphysema)
+B. Phù phổi (pulmonary edema)
+C. Hen phế quản (asthma)
+D. Nghẽn mạch phổi (pulmonary embolism)
+Đáp án: B
+Giải thích: Trong phù phổi, dịch thoát vào khoang kẽ giữa phế nang và mao mạch. Lớp dịch này làm tăng quãng đường mà oxy phải đi qua để vào được máu, do đó cản trở và làm chậm quá trình khuếch tán khí. Khí phế thũng làm giảm diện tích bề mặt, hen làm tắc đường dẫn khí, và nghẽn mạch phổi làm giảm tưới máu.
+
+Câu 47. Tại sao các bệnh lý ảnh hưởng đến màng phế nang-mao mạch thường gây giảm pO2​ máu nặng hơn so với tăng pCO2​ máu?
+A. Vì CO2​ không cần khuếch tán qua màng
+B. Vì CO2​ có khả năng khuếch tán qua màng nhanh hơn oxy khoảng 20 lần
+C. Vì hemoglobin có ái lực với CO2​ cao hơn oxy
+D. Vì cơ thể có cơ chế bù trừ cho tăng pCO2​ tốt hơn
+Đáp án: B
+Giải thích: CO2​ có độ hòa tan trong nước cao hơn nhiều so với oxy. Đặc tính vật lý này làm cho nó có khả năng khuếch tán qua màng sinh học nhanh hơn oxy khoảng 20 lần. Do đó, trong các bệnh lý làm dày màng phế nang-mao mạch, sự vận chuyển oxy bị ảnh hưởng nghiêm trọng trong khi việc đào thải CO2​ vẫn có thể diễn ra tương đối bình thường.
+
+Câu 48. Dạng hemoglobin nào sau đây gắn với carbon monoxid (CO) và không có khả năng vận chuyển oxy?
+A. Oxyhemoglobin (HbO2​)
+B. Deoxyhemoglobin (HHb)
+C. Carboxyhemoglobin (HbCO)
+D. Methemoglobin (MetHb)
+Đáp án: C
+Giải thích: Carboxyhemoglobin (HbCO) là dạng hemoglobin mà vị trí gắn oxy đã bị chiếm bởi CO. Ái lực của Hb với CO mạnh hơn với oxy khoảng 200-250 lần, do đó chỉ cần một lượng nhỏ CO trong không khí cũng có thể chiếm một phần lớn Hb, làm giảm nghiêm trọng khả năng vận chuyển oxy của máu.
+
+Câu 49. Độ bão hòa oxy (sO2​) được tính toán từ máy khí máu có thể không chính xác trong trường hợp nào sau đây?
+A. Bệnh nhân bị sốt cao
+B. Bệnh nhân bị ngộ độc carbon monoxid (CO)
+C. Bệnh nhân bị thiếu máu
+D. Bệnh nhân đang thở oxy liều cao
+Đáp án: B
+Giải thích: sO2​ tính toán (calculated sO2​) được suy ra từ giá trị pO2​, pH và nhiệt độ, dựa trên giả định rằng đường cong phân ly Hb là bình thường và không có các dạng hemoglobin bất thường. Trong ngộ độc CO, có một lượng lớn HbCO không có khả năng gắn oxy. Máy khí máu không "biết" điều này và sẽ tính toán một giá trị sO2​ cao giả tạo dựa trên pO2​ của lượng oxy hòa tan, trong khi độ bão hòa oxy thực tế (đo bằng co-oximeter) lại rất thấp. Do đó, "kết quả tính toán được có thể khác biệt có ý nghĩa với kết quả định lượng" và "không nên dùng đánh giá tình trạng oxy" trong những trường hợp này.
+
+Câu 50. Sự khác biệt cơ bản giữa độ bão hòa oxy (sO2​) và phần trăm oxyhemoglobin (fHbO2​) là gì?
+A. sO2​ đo oxy hòa tan, fHbO2​ đo oxy gắn với Hb
+B. sO2​ chỉ tính đến Hb chức năng, trong khi fHbO2​ tính trên tổng số Hb
+C. fHbO2​ chỉ tính đến Hb chức năng, trong khi sO2​ tính trên tổng số Hb
+D. Không có sự khác biệt, hai thông số này là một
+Đáp án: B
+Giải thích: Tài liệu định nghĩa rất rõ:
+sO2​=cHbO2​/(cHbO2​+cHHb)×100. Mẫu số chỉ bao gồm các dạng Hb có khả năng gắn oxy (Hb chức năng).
+fHbO2​=cHbO2​/ctHb=cHbO2​/(cHbO2​+cHHb+cdysHb)×100. Mẫu số bao gồm tổng lượng Hb trong máu, kể cả các dạng không có khả năng gắn oxy (dyshemoglobins như HbCO, MetHb).
+Do đó, khi có mặt dyshemoglobin, giá trị fHbO2​ sẽ thấp hơn sO2​.
+
+Câu 51. Đường cong phân ly hemoglobin-oxy có dạng hình sigma (chữ S). Điều này phản ánh đặc tính nào của hemoglobin?
+A. Khả năng gắn không thuận nghịch với oxy
+B. Sự gắn kết hợp tác (cooperative binding)
+C. Khả năng hoạt động như một enzyme
+D. Trọng lượng phân tử lớn
+Đáp án: B
+Giải thích: Dạng hình chữ S cho thấy ái lực của Hb với oxy thay đổi khi nó gắn với oxy. Khi phân tử oxy đầu tiên gắn vào một tiểu đơn vị heme, nó làm thay đổi cấu trúc của các tiểu đơn vị còn lại, làm cho chúng dễ dàng gắn với các phân tử oxy tiếp theo hơn. Đây được gọi là sự gắn kết hợp tác, tạo ra đoạn dốc đứng của đường cong, cho phép giải phóng một lượng lớn oxy chỉ với một sự thay đổi nhỏ của pO2​ ở mô.
+
+Câu 52. Yếu tố nào sau đây gây dịch chuyển đường cong phân ly hemoglobin-oxy sang phải?
+A. Giảm nhiệt độ
+B. Tăng pH máu (nhiễm kiềm)
+C. Tăng nồng độ CO2​
+D. Giảm nồng độ 2,3-DPG
+Đáp án: C
+Giải thích: Dịch chuyển sang phải có nghĩa là giảm ái lực của Hb với oxy, giúp giải phóng oxy cho mô dễ dàng hơn. Điều này xảy ra trong môi trường của các mô đang hoạt động chuyển hóa mạnh, nơi có nhiệt độ tăng, pH giảm (tăng H+), pCO2​ tăng và nồng độ 2,3-DPG tăng.
+
+Câu 53. Một bệnh nhân bị nhiễm toan lactic do sốc nhiễm khuẩn. Sự dịch chuyển của đường cong phân ly oxy trong trường hợp này có tác dụng sinh lý gì?
+A. Tăng cường gắn oxy tại phổi
+B. Giảm khả năng vận chuyển CO2​
+C. Tăng cường giải phóng oxy cho các mô đang thiếu oxy
+D. Gây ra methemoglobinemia
+Đáp án: C
+Giải thích: Nhiễm toan lactic làm giảm pH máu (tăng H+). Theo hiệu ứng Bohr, sự gia tăng H+ (và cả CO2​) sẽ làm dịch chuyển đường cong sang phải. Sự dịch chuyển này làm giảm ái lực của Hb với oxy, giúp Hb "nhả" oxy ra một cách hiệu quả hơn tại các mô ngoại vi, nơi đang rất cần oxy để duy trì chuyển hóa hiếu khí. Đây là một cơ chế thích nghi quan trọng.
+
+Câu 54. Tình huống nào sau đây sẽ làm dịch chuyển đường cong phân ly oxy sang trái, làm cản trở việc giải phóng oxy cho mô?
+A. Sốt cao
+B. Vận động thể lực mạnh
+C. Truyền máu dự trữ lâu ngày (ít 2,3-DPG)
+D. Nhiễm toan ceton do đái tháo đường
+Đáp án: C
+Giải thích: Dịch chuyển sang trái có nghĩa là tăng ái lực của Hb với oxy, làm Hb "giữ chặt" oxy hơn và khó giải phóng cho mô. Điều này xảy ra khi nhiệt độ giảm, pH tăng (kiềm), pCO2​ giảm, và nồng độ 2,3-DPG giảm. Máu được dự trữ trong ngân hàng máu sẽ bị mất dần 2,3-DPG, do đó khi truyền cho bệnh nhân có thể tạm thời làm cản trở việc cung cấp oxy.
+
+Câu 55. Methemoglobin (MetHb) là dạng hemoglobin có đặc điểm gì?
+A. Gắn với CO2​ thay vì oxy
+B. Sắt trong nhân heme ở trạng thái hóa trị ba (Fe3+) và không thể gắn oxy
+C. Là dạng khử của hemoglobin (HHb)
+D. Chỉ có ở bào thai
+Đáp án: B
+Giải thích: Để có thể gắn thuận nghịch với oxy, sắt trong nhân heme phải ở trạng thái hóa trị hai (Fe2+). Trong Methemoglobin, sắt đã bị oxy hóa thành dạng hóa trị ba (Fe3+), làm cho nó mất khả năng gắn kết với oxy. Cơ thể có enzyme methemoglobin reductase để khử Fe3+ trở lại Fe2+.
+
+Câu 56. Hàm lượng oxy (oxygen content) trong máu phụ thuộc vào những yếu tố chính nào?
+A. Chỉ phụ thuộc vào pO2​
+B. Chỉ phụ thuộc vào nồng độ hemoglobin
+C. Nồng độ hemoglobin, độ bão hòa oxy của hemoglobin, và lượng oxy hòa tan
+D. Cung lượng tim và huyết áp
+Đáp án: C
+Giải thích: Hàm lượng oxy là tổng lượng oxy có trong một thể tích máu. Nó bao gồm hai thành phần: lượng oxy gắn với hemoglobin (phụ thuộc vào nồng độ Hb và độ bão hòa sO2​ hoặc fHbO2​) và một lượng nhỏ oxy hòa tan trực tiếp trong huyết tương (phụ thuộc vào pO2​). Công thức tính thể hiện rõ điều này: Hàm lượng O2​≈(Hb×1.39×sO2​)+(pO2​×0.003).
+
+Câu 57. Một người khỏe mạnh có Hb=15 g/dL, sO2​=98%, pO2​=100 mmHg. Hàm lượng oxy trong máu động mạch của người này xấp xỉ bao nhiêu?
+A. 15 ml/100 ml
+B. 18 ml/100 ml
+C. 20.7 ml/100 ml
+D. 25 ml/100 ml
+Đáp án: C
+Giải thích: Sử dụng công thức và các hằng số từ tài liệu:
+Lượng oxy gắn Hb = 15 g/dL×1.39 mL/g×0.98≈20.4 mL/dL.
+Lượng oxy hòa tan = 100 mmHg×0.00314 mL/dL/mmHg≈0.3 mL/dL.
+Tổng hàm lượng oxy = 20.4+0.3=20.7 mL/dL (hay 20.7 ml/100 ml).
+
+Câu 58. Pulse oximetry (máy đo oxy qua da) đo thông số nào và có thể bị ảnh hưởng bởi yếu tố nào?
+A. Đo fHbO2​, không bị ảnh hưởng bởi tưới máu kém
+B. Đo pO2​, không bị ảnh hưởng bởi MetHb
+C. Đo sO2​ (ước tính), có thể cho kết quả cao giả tạo khi có mặt HbCO
+D. Đo nồng độ Hb, không bị ảnh hưởng bởi thiếu máu
+Đáp án: C
+Giải thích: Pulse oximetry hoạt động bằng cách chiếu ánh sáng qua mô và phân biệt HbO2​ và HHb. Nó không thể phân biệt được các dạng dyshemoglobin như HbCO hay MetHb. Do đó, nó tính toán độ bão hòa dựa trên giả định chỉ có Hb chức năng, tương tự như sO2​. Khi có HbCO (ví dụ ngộ độc khói thuốc), máy sẽ "nhầm" HbCO với HbO2​, dẫn đến một giá trị bão hòa cao giả tạo. Ngoài ra, kết quả còn phụ thuộc vào tưới máu tốt và không bị ảnh hưởng bởi thiếu máu nặng.
+
+Câu 59. Tại sao việc sử dụng oxy liều cao kéo dài có thể gây hại?
+A. Vì nó làm giảm nồng độ hemoglobin
+B. Vì nó có thể gây ngộ độc oxy cho phổi và ức chế trung tâm hô hấp
+C. Vì nó làm tăng sản xuất 2,3-DPG
+D. Vì nó làm tăng đáng kể hàm lượng oxy trong máu
+Đáp án: B
+Giải thích: Mặc dù oxy cần thiết cho sự sống, nồng độ cao (đặc biệt là FiO2​≥60%) có thể gây độc trực tiếp cho tế bào phổi, tạo ra các gốc tự do gây tổn thương. Ở những bệnh nhân bị ứ CO2​ mạn tính (như COPD), trung tâm hô hấp của họ đã quen với pCO2​ cao và hoạt động dựa vào "kích thích do thiếu oxy". Việc cho thở oxy liều cao sẽ làm mất đi kích thích này, có thể gây giảm thông khí, làm ứ CO2​ nặng hơn và dẫn đến hôn mê.
+
+Câu 60. Hiệu ứng Bohr mô tả ảnh hưởng của yếu tố nào lên ái lực của hemoglobin với oxy?
+A. Ảnh hưởng của nhiệt độ
+B. Ảnh hưởng của nồng độ H+ và pCO2​
+C. Ảnh hưởng của nồng độ 2,3-DPG
+D. Ảnh hưởng của áp suất khí quyển
+Đáp án: B
+Giải thích: Hiệu ứng Bohr là một tên gọi đặc biệt cho hiện tượng dịch chuyển đường cong phân ly oxy do sự thay đổi pH (nồng độ H+) và pCO2​. Cụ thể, khi H+ và pCO2​ tăng (như ở mô), ái lực của Hb với oxy giảm (đường cong dịch phải), giúp giải phóng oxy. Đây là một khía cạnh quan trọng của sự điều hòa sinh lý được mô tả trong tài liệu.
+
+Phần III: Các Rối Loạn Thăng Bằng Kiềm-Toan Đơn Thuần
+3.1 Nhiễm Acid Chuyển Hóa
+Câu 61. Nhiễm acid chuyển hóa được định nghĩa là tình trạng bệnh lý có đặc điểm chính là:
+A. Tăng pCO2​ tiên phát
+B. Giảm pCO2​ tiên phát
+C. Tăng HCO3−​ tiên phát
+D. Giảm HCO3−​ tiên phát
+Đáp án: D
+Giải thích: Theo định nghĩa, nhiễm acid chuyển hóa là một rối loạn bắt nguồn từ các quá trình chuyển hóa (không phải hô hấp), đặc trưng bởi sự giảm nồng độ bicarbonat (HCO3−​) trong máu, dẫn đến giảm pH.
+
+Câu 62. Phản ứng bù trừ của hệ hô hấp đối với tình trạng nhiễm acid chuyển hóa là gì?
+A. Giảm thông khí để giữ lại CO2​
+B. Tăng thông khí để thải trừ CO2​
+C. Không có phản ứng bù trừ từ hệ hô hấp
+D. Tăng sản xuất HCO3−​ ở phổi
+Đáp án: B
+Giải thích: Khi pH máu giảm do nguyên nhân chuyển hóa, các thụ thể hóa học sẽ bị kích thích, báo hiệu cho trung tâm hô hấp ở hành não. Phản ứng bù trừ là tăng tốc độ và độ sâu của nhịp thở (tăng thông khí, hay còn gọi là nhịp thở Kussmaul) để đào thải càng nhiều CO2​ càng tốt. Việc giảm pCO2​ (thành phần acid của hệ đệm) sẽ giúp nâng pH máu trở lại gần mức bình thường.
+
+Câu 63. Case lâm sàng: Một bệnh nhân nam 25 tuổi, mắc đái tháo đường type 1, được đưa vào cấp cứu trong tình trạng lơ mơ, thở nhanh và sâu. Kết quả xét nghiệm: Na+ 140 mmol/L, K+ 5.8 mmol/L, Cl- 100 mmol/L, HCO3−​ 10 mmol/L. Khoảng trống anion (Anion Gap - AG) của bệnh nhân này là bao nhiêu và nó gợi ý nguyên nhân gì?
+A. AG = 30 mmol/L, gợi ý nhiễm toan ceton
+B. AG = 10 mmol/L, gợi ý tiêu chảy
+C. AG = 50 mmol/L, gợi ý ngộ độc methanol
+D. AG = 20 mmol/L, gợi ý suy thận
+Đáp án: A
+Giải thích: Khoảng trống anion được tính bằng công thức: AG=Na+−(Cl−+HCO3−​).
+Thay số: AG=140−(100+10)=140−110=30 mmol/L.
+Giá trị AG bình thường là 8-12 mmol/L. AG tăng cao (30 mmol/L) chỉ ra sự có mặt của các anion không đo được. Ở bệnh nhân đái tháo đường, nguyên nhân phổ biến nhất gây nhiễm acid chuyển hóa có AG tăng cao là sự tích tụ của các thể ceton (acetoacetate, beta-hydroxybutyrate), tức là nhiễm toan ceton.
+
+Câu 64. Nguyên nhân nào sau đây gây ra nhiễm acid chuyển hóa với khoảng trống anion BÌNH THƯỜNG (tăng clo máu)?
+A. Nhiễm toan lactic
+B. Suy thận mạn
+C. Tiêu chảy nặng
+D. Ngộ độc salicylat
+Đáp án: C
+Giải thích: Trong tiêu chảy, cơ thể mất một lượng lớn dịch ruột chứa nhiều bicarbonat. Sự mất mát HCO3−​ (một anion) sẽ được bù trừ bằng cách thận tăng cường tái hấp thu một anion khác là Cl− để duy trì cân bằng điện tích. Do đó, HCO3−​ giảm nhưng Cl− tăng, làm cho khoảng trống anion Na+−(Cl−+HCO3−​) vẫn trong giới hạn bình thường. Tình trạng này còn được gọi là nhiễm toan tăng clo máu.
+
+Câu 65. Tại sao trong nhiễm acid chuyển hóa có AG tăng, nồng độ clo máu thường không tăng?
+A. Vì thận tăng thải clo để bù trừ
+B. Vì clo di chuyển vào nội bào
+C. Vì sự mất HCO3−​ được thay thế bằng một anion không đo được (ví dụ: lactat, ceton)
+D. Vì bệnh nhân thường bị nôn ói kèm theo
+Đáp án: C
+Giải thích: Nguyên tắc cơ bản là duy trì sự trung hòa về điện. Trong nhiễm acid chuyển hóa có AG tăng, HCO3−​ giảm do bị trung hòa bởi một acid mạnh (ví dụ: acid lactic). Anion của acid đó (lactat) sẽ thay thế vị trí của HCO3−​. Vì lactat không được đo trong công thức tính AG, nên "khoảng trống" giữa các cation và anion đo được sẽ tăng lên. Nồng độ clo không cần phải thay đổi để bù vào sự thiếu hụt anion.
+
+Câu 66. Case lâm sàng: Một bệnh nhân nghiện rượu được tìm thấy bất tỉnh. Khí máu động mạch cho thấy: pH 7.15, pCO2​ 25 mmHg, HCO3−​ 8 mmol/L, pO2​ 90 mmHg. Chẩn đoán phù hợp nhất là gì?
+A. Nhiễm acid hô hấp cấp
+B. Nhiễm kiềm chuyển hóa có bù trừ
+C. Nhiễm acid chuyển hóa có bù trừ của hệ hô hấp
+D. Rối loạn hỗn hợp
+Đáp án: C
+Giải thích: pH 7.15 là tình trạng nhiễm acid. Nguyên nhân chính là do HCO3−​ rất thấp (8 mmol/L), đây là đặc điểm của nhiễm acid chuyển hóa. Phản ứng bù trừ của phổi là tăng thông khí để thải CO2​, thể hiện qua giá trị pCO2​ thấp (25 mmHg, bình thường ~40 mmHg). Bệnh cảnh nghiện rượu có thể gợi ý nhiễm toan ceton do rượu hoặc nhiễm toan lactic.
+
+Câu 67. Trong nhiễm toan ống thận (Renal Tubular Acidosis - RTA), cơ chế chính gây ra nhiễm acid chuyển hóa là gì?
+A. Giảm mức lọc cầu thận
+B. Tăng sản xuất acid lactic tại thận
+C. Thận không có khả năng bài tiết acid (H+) hoặc tái hấp thu HCO3−​ một cách hiệu quả
+D. Tăng chuyển hóa protein tại thận
+Đáp án: C
+Giải thích: RTA là một nhóm bệnh lý mà chức năng lọc của cầu thận có thể bình thường, nhưng các ống thận lại bị khiếm khuyết. Tùy thuộc vào type RTA, ống thận có thể không tái hấp thu đủ HCO3−​ từ dịch lọc (RTA type 2) hoặc không bài tiết đủ H+ ở ống lượn xa (RTA type 1). Cả hai cơ chế này đều dẫn đến nhiễm acid chuyển hóa, thường là với AG bình thường (tăng clo máu).
+
+Câu 68. Nồng độ Kali máu (K+) thường thay đổi như thế nào trong nhiễm acid chuyển hóa cấp tính (không do bệnh thận)?
+A. Giảm
+B. Tăng
+C. Không đổi
+D. Tăng gấp đôi
+Đáp án: B
+Giải thích: Trong tình trạng nhiễm acid, nồng độ ion H+ ở ngoại bào tăng cao. Để đệm bớt lượng H+ này, một phần sẽ di chuyển vào trong tế bào. Để duy trì cân bằng điện tích, ion kali (K+), là cation chính trong nội bào, sẽ di chuyển từ trong tế bào ra ngoài. Điều này dẫn đến tình trạng tăng kali máu.
+
+Câu 69. Case lâm sàng: Một bệnh nhân 60 tuổi bị tiêu chảy cấp nặng trong 3 ngày. Kết quả khí máu nào sau đây là phù hợp nhất với bệnh cảnh này?
+A. pH 7.50, pCO2​ 50 mmHg, HCO3−​ 40 mmol/L
+B. pH 7.25, pCO2​ 55 mmHg, HCO3−​ 26 mmol/L
+C. pH 7.28, pCO2​ 28 mmHg, HCO3−​ 12 mmol/L
+D. pH 7.52, pCO2​ 25 mmHg, HCO3−​ 20 mmol/L
+Đáp án: C
+Giải thích: Tiêu chảy nặng gây mất HCO3−​, dẫn đến nhiễm acid chuyển hóa (pH giảm, HCO3−​ giảm). Cơ thể sẽ bù trừ bằng cách tăng thông khí để giảm pCO2​. Lựa chọn C (pH 7.28, HCO3−​ 12, pCO2​ 28) phản ánh đúng tình trạng nhiễm acid chuyển hóa có bù trừ của hô hấp.
+
+Câu 70. Ngộ độc chất nào sau đây gây ra nhiễm acid chuyển hóa có khoảng trống anion tăng cao?
+A. Clorua amon
+B. Nước biển
+C. Ethylene glycol (chất chống đông)
+D. Bicarbonat natri
+Đáp án: C
+Giải thích: Ethylene glycol được chuyển hóa trong cơ thể thành các acid hữu cơ độc hại như acid glycolic và acid oxalic. Các acid này tích tụ trong máu, trung hòa bicarbonat và tạo ra một khoảng trống anion tăng cao. Các nguyên nhân khác như ngộ độc methanol, salicylat, và nhiễm toan lactic cũng thuộc nhóm này. Uống clorua amon gây nhiễm toan tăng clo máu.
+
+Câu 71. Thời gian cần thiết để thận đạt được mức bù trừ tối đa cho một tình trạng nhiễm acid chuyển hóa là bao lâu?
+A. 1-2 giờ
+B. 12-24 giờ
+C. 2-4 ngày
+D. 1 tuần
+Đáp án: C
+Giải thích: Phản ứng bù trừ của phổi xảy ra nhanh chóng (trong vòng vài giờ), nhưng phản ứng của thận thì chậm hơn nhiều. Thận cần thời gian để tăng cường các quá trình enzyme liên quan đến việc sản xuất amoniac và bài tiết acid. Tài liệu ghi rõ hoạt động này "cần 2 đến 4 ngày để đạt mức tối đa".
+
+Câu 72. Tình trạng thiếu oxy mô nặng có thể dẫn đến nhiễm acid chuyển hóa do:
+A. Tăng sản xuất acid uric
+B. Tăng sản xuất acid lactic
+C. Giảm bài tiết CO2​
+D. Tăng phân hủy protein
+Đáp án: B
+Giải thích: Khi mô không nhận đủ oxy, chúng không thể thực hiện chu trình Krebs và chuỗi hô hấp tế bào một cách hiệu quả. Thay vào đó, tế bào chuyển sang con đường chuyển hóa yếm khí, trong đó glucose được chuyển thành acid lactic. Sự tích tụ acid lactic trong máu gây ra nhiễm toan lactic, một dạng nhiễm acid chuyển hóa có AG tăng.
+
+Câu 73. Trong nhiễm acid chuyển hóa, nước tiểu của bệnh nhân thường có pH như thế nào (nếu chức năng thận bình thường)?
+A. Kiềm (pH > 7)
+B. Trung tính (pH = 7)
+C. Acid (pH < 5.5)
+D. Không thay đổi
+Đáp án: C
+Giải thích: Khi cơ thể bị nhiễm acid, một trong những phản ứng bù trừ quan trọng của thận là tăng cường bài tiết acid (H+) ra khỏi cơ thể qua nước tiểu. Điều này làm cho nước tiểu trở nên có tính acid cao, với pH có thể giảm xuống mức tối thiểu là 4.5.
+
+Câu 74. Bệnh cường cận giáp có thể gây ra nhiễm acid chuyển hóa. Đây là một trong những nguyên nhân được liệt kê trong tài liệu.
+A. Đúng
+B. Sai
+Đáp án: A
+Giải thích: Bảng 8.2 trong tài liệu liệt kê "Cường cận giáp" là một trong các nguyên nhân gây nhiễm acid chuyển hóa. Cơ chế có thể liên quan đến tác động của hormone cận giáp (PTH) lên ống thận, làm giảm tái hấp thu bicarbonat.
+
+Câu 75. Tình trạng nào sau đây KHÔNG phải là nguyên nhân gây nhiễm acid chuyển hóa có AG tăng?
+A. Nhiễm toan ceton trong đái tháo đường
+B. Nhiễm toan ống thận
+C. Ngộ độc salicylat
+D. Suy thận
+Đáp án: B
+Giải thích: Nhiễm toan ống thận (RTA) là một nguyên nhân kinh điển của nhiễm acid chuyển hóa có AG bình thường (tăng clo máu), do khiếm khuyết trong việc xử lý acid hoặc bicarbonat tại ống thận. Các lựa chọn còn lại (nhiễm toan ceton, ngộ độc salicylat, suy thận) đều đặc trưng bởi sự tích tụ của các anion không đo được, do đó gây ra AG tăng.
+
+3.2 Nhiễm Kiềm Chuyển Hóa
+Câu 76. Nhiễm kiềm chuyển hóa được đặc trưng bởi sự thay đổi tiên phát nào trong các thông số khí máu?
+A. Giảm HCO3−​
+B. Tăng HCO3−​
+C. Tăng pCO2​
+D. Giảm pCO2​
+Đáp án: B
+Giải thích: Nhiễm kiềm chuyển hóa là một rối loạn gây ra bởi sự dư thừa base hoặc mất acid khỏi cơ thể. Về mặt hóa sinh, nó được định nghĩa là sự gia tăng tiên phát của nồng độ bicarbonat (HCO3−​) trong huyết tương, dẫn đến tăng pH.
+
+Câu 77. Phản ứng bù trừ của hệ hô hấp đối với nhiễm kiềm chuyển hóa là gì, và tại sao nó thường bị giới hạn?
+A. Tăng thông khí; giới hạn bởi sự mệt mỏi của cơ hô hấp
+B. Giảm thông khí; giới hạn bởi nguy cơ gây thiếu oxy máu
+C. Không thay đổi thông khí; vì hô hấp không bù cho chuyển hóa
+D. Co thắt phế quản; giới hạn bởi phản xạ ho
+Đáp án: B
+Giải thích: Để bù cho tình trạng pH tăng, trung tâm hô hấp bị ức chế, dẫn đến giảm thông khí (thở chậm hơn, nông hơn) nhằm giữ lại CO2​ và làm giảm pH. Tuy nhiên, cơ chế này bị giới hạn vì nếu giảm thông khí quá nhiều, pO2​ trong máu sẽ giảm xuống mức nguy hiểm, kích thích các thụ thể hóa học và buộc cơ thể phải thở trở lại. Do đó, pCO2​ hiếm khi tăng quá 60 mmHg trong quá trình bù trừ này.
+
+Câu 78. Case lâm sàng: Một bệnh nhân nữ 45 tuổi bị hẹp môn vị và nôn ói nhiều trong vài ngày. Kết quả khí máu động mạch có khả năng nhất là:
+A. pH 7.25, pCO2​ 30 mmHg, HCO3−​ 15 mmol/L
+B. pH 7.55, pCO2​ 48 mmHg, HCO3−​ 42 mmol/L
+C. pH 7.35, pCO2​ 60 mmHg, HCO3−​ 35 mmol/L
+D. pH 7.20, pCO2​ 65 mmHg, HCO3−​ 28 mmol/L
+Đáp án: B
+Giải thích: Nôn ói nhiều gây mất dịch vị chứa HCl, dẫn đến mất H+ và Cl−, gây ra nhiễm kiềm chuyển hóa (pH tăng, HCO3−​ tăng). Phổi sẽ bù trừ bằng cách giảm thông khí để tăng pCO2​. Lựa chọn B phản ánh chính xác tình trạng này: pH kiềm (7.55), HCO3−​ rất cao (42), và pCO2​ tăng để bù trừ (48).
+
+Câu 79. Xét nghiệm nồng độ Clorua trong nước tiểu (Cl- niệu) hữu ích trong việc phân biệt các nguyên nhân gây nhiễm kiềm chuyển hóa. Một giá trị Cl- niệu thấp (< 20 mmol/L) gợi ý nguyên nhân nào?
+A. Cường aldosteron
+B. Hội chứng Cushing
+C. Mất Clorua qua đường tiêu hóa (nôn ói) hoặc do dùng lợi tiểu
+D. Lạm dụng cam thảo
+Đáp án: C
+Giải thích: Cl- niệu thấp cho thấy thận đang cố gắng giữ lại Clorua một cách tối đa. Điều này xảy ra trong các tình trạng mất Clorua ngoại thận (như nôn ói, hút dịch dạ dày) hoặc sau khi ngừng dùng thuốc lợi tiểu. Những trường hợp này thường đáp ứng với việc truyền dung dịch muối (saline-responsive). Ngược lại, các nguyên nhân như cường aldosteron gây ra Cl- niệu cao và không đáp ứng với muối.
+
+Câu 80. Hiện tượng "nước tiểu acid nghịch lý" (paradoxical aciduria) có thể xảy ra trong nhiễm kiềm chuyển hóa khi có tình trạng nào đi kèm?
+A. Thiếu hụt Kali (hạ kali máu) nặng
+B. Tăng natri máu
+C. Suy gan
+D. Sốt cao
+Đáp án: A
+Giải thích: Bình thường, trong nhiễm kiềm chuyển hóa, thận sẽ thải HCO3−​ và làm nước tiểu có tính kiềm. Tuy nhiên, nếu có tình trạng thiếu hụt kali nặng, để tái hấp thu Na+ ở ống lượn xa, tế bào ống thận sẽ ưu tiên bài tiết H+ thay vì K+ (vì không có đủ K+ để trao đổi). Việc bài tiết H+ này làm cho nước tiểu trở nên có tính acid, mặc dù máu của bệnh nhân đang bị kiềm. Đây là một hiện tượng "nghịch lý".
+
+Câu 81. Nguyên nhân nào sau đây gây ra nhiễm kiềm chuyển hóa?
+A. Tiêu chảy
+B. Sử dụng thuốc lợi tiểu quai (ví dụ: furosemide)
+C. Nhiễm toan ceton
+D. Hít phải khói
+Đáp án: B
+Giải thích: Thuốc lợi tiểu quai và thiazide làm tăng bài tiết Na+, K+, Cl− và nước. Việc mất dịch gây co rút thể tích, kích thích hệ Renin-Angiotensin-Aldosterone, dẫn đến tăng tái hấp thu Na+ và bài tiết K+ và H+, gây ra nhiễm kiềm chuyển hóa. Ngoài ra, việc mất Cl− cũng góp phần duy trì tình trạng kiềm.
+
+Câu 82. Hội chứng sữa-kiềm (milk-alkali syndrome) là một nguyên nhân của nhiễm kiềm chuyển hóa, xảy ra do:
+A. Uống quá nhiều sữa và các chất kháng acid chứa calci
+B. Không dung nạp lactose
+C. Dị ứng với protein sữa
+D. Uống sữa bị nhiễm khuẩn
+Đáp án: A
+Giải thích: Hội chứng này xảy ra khi một người tiêu thụ một lượng lớn calci (thường từ sữa hoặc thực phẩm chức năng) và các chất kiềm có thể hấp thu (như calci carbonat trong các thuốc kháng acid). Điều này dẫn đến tăng calci máu, nhiễm kiềm chuyển hóa và suy thận.
+
+Câu 83. Tại sao truyền một lượng lớn máu dự trữ có thể gây ra nhiễm kiềm chuyển hóa?
+A. Vì máu dự trữ có pH rất cao
+B. Vì chất chống đông citrat trong máu dự trữ được chuyển hóa thành bicarbonat ở gan
+C. Vì máu dự trữ chứa nhiều kali
+D. Vì nó gây ra phản ứng dị ứng
+Đáp án: B
+Giải thích: Máu được dự trữ với chất chống đông là citrat. Khi được truyền vào cơ thể, citrat sẽ được gan chuyển hóa. Mỗi phân tử citrat được chuyển hóa sẽ tạo ra ba phân tử bicarbonat (HCO3−​). Nếu truyền máu với số lượng lớn và nhanh, lượng bicarbonat được tạo ra có thể vượt quá khả năng điều hòa của cơ thể, dẫn đến nhiễm kiềm chuyển hóa.
+
+Câu 84. Các tình trạng cường vỏ thượng thận như hội chứng Cushing hoặc cường aldosteron gây nhiễm kiềm chuyển hóa thông qua cơ chế nào?
+A. Kích thích trung tâm hô hấp
+B. Tăng cường hoạt động của các mineralocorticoid, gây giữ Na+ và thải K+ và H+
+C. Giảm sản xuất acid ở dạ dày
+D. Tăng phân hủy protein
+Đáp án: B
+Giải thích: Cả cortisol (ở nồng độ cao trong hội chứng Cushing) và aldosteron đều có hoạt tính mineralocorticoid. Chúng tác động lên ống lượn xa và ống góp của thận, làm tăng tái hấp thu natri và nước, đồng thời tăng bài tiết kali và ion hydro. Việc mất H+ qua nước tiểu là nguyên nhân trực tiếp gây ra nhiễm kiềm chuyển hóa.
+
+Câu 85. Trong nhiễm kiềm chuyển hóa, nồng độ các ion K+ và Cl− trong máu thường thay đổi như thế nào?
+A. Tăng K+, tăng Cl−
+B. Tăng K+, giảm Cl−
+C. Giảm K+, tăng Cl−
+D. Giảm K+, giảm Cl−
+Đáp án: D
+Giải thích: Nhiều nguyên nhân gây nhiễm kiềm chuyển hóa (nôn ói, lợi tiểu) đều đi kèm với việc mất K+ và Cl−. Ngoài ra, trong tình trạng kiềm, H+ sẽ di chuyển từ nội bào ra ngoại bào để đệm, và K+ sẽ di chuyển vào nội bào để duy trì cân bằng điện tích, gây hạ kali máu. Do đó, nhiễm kiềm chuyển hóa thường đi kèm với hạ kali máu và hạ clo máu.
+
+3.3 Nhiễm Acid Hô Hấp
+Câu 86. Nhiễm acid hô hấp là tình trạng giảm pH máu do nguyên nhân tiên phát nào?
+A. Tăng sản xuất acid lactic
+B. Mất bicarbonat qua thận
+C. Giảm thông khí phế nang gây ứ đọng CO2​
+D. Tăng thông khí phế nang gây thải trừ CO2​
+Đáp án: C
+Giải thích: Nhiễm acid hô hấp xảy ra khi hệ hô hấp không thể đào thải CO2​ ra khỏi cơ thể một cách hiệu quả. Sự tích tụ CO2​ trong máu (tăng pCO2​) làm tăng nồng độ acid carbonic (H2​CO3​), dẫn đến giảm pH máu. Tình trạng này còn được gọi là giảm thông khí (hypoventilation).
+
+Câu 87. Case lâm sàng: Một bệnh nhân 65 tuổi có tiền sử bệnh phổi tắc nghẽn mạn tính (COPD) nặng nhập viện vì khó thở tăng lên. Khí máu động mạch cho thấy: pH 7.32, pCO2​ 70 mmHg, HCO3−​ 38 mmol/L, pO2​ 50 mmHg. Chẩn đoán nào là phù hợp nhất?
+A. Nhiễm acid hô hấp cấp
+B. Nhiễm acid hô hấp mạn tính có bù trừ
+C. Nhiễm kiềm chuyển hóa
+D. Nhiễm acid chuyển hóa
+Đáp án: B
+Giải thích: Bệnh nhân có tình trạng nhiễm acid (pH 7.32). Nguyên nhân là do pCO2​ rất cao (70 mmHg), xác định đây là nhiễm acid hô hấp. Tuy nhiên, nồng độ HCO3−​ cũng tăng rất cao (38 mmol/L), cho thấy thận đã có thời gian dài để bù trừ bằng cách giữ lại bicarbonat. Đây là hình ảnh điển hình của nhiễm acid hô hấp mạn tính (do COPD) có bù trừ của thận.
+
+Câu 88. Nguyên nhân nào sau đây có khả năng gây ra nhiễm acid hô hấp CẤP TÍNH?
+A. Bệnh phổi tắc nghẽn mạn tính (COPD)
+B. Sống ở vùng núi cao
+C. Quá liều thuốc phiện (opioid) gây ức chế trung tâm hô hấp
+D. Lo lắng, hoảng sợ
+Đáp án: C
+Giải thích: Nhiễm acid hô hấp cấp xảy ra khi có một sự kiện đột ngột làm giảm thông khí. Việc dùng quá liều các thuốc an thần hoặc thuốc phiện có thể ức chế mạnh trung tâm hô hấp ở hành não, làm bệnh nhân thở rất chậm và nông, dẫn đến ứ đọng CO2​ cấp tính. COPD gây ra tình trạng mạn tính. Sống ở núi cao và lo lắng gây nhiễm kiềm hô hấp.
+
+Câu 89. Sự khác biệt chính về kết quả xét nghiệm giữa nhiễm acid hô hấp cấp và mạn là gì?
+A. Mức độ tăng pCO2​
+B. Mức độ giảm pO2​
+C. Mức độ tăng HCO3−​ để bù trừ
+D. Nồng độ clo máu
+Đáp án: C
+Giải thích: Trong nhiễm acid hô hấp cấp, sự kiện xảy ra quá nhanh nên thận chưa kịp bù trừ, do đó HCO3−​ chỉ tăng rất nhẹ (do các hệ đệm hóa học). Ngược lại, trong nhiễm acid hô hấp mạn, thận có đủ thời gian (vài ngày) để tăng cường tái hấp thu HCO3−​, dẫn đến nồng độ HCO3−​ trong máu tăng lên đáng kể. Đây là dấu hiệu quan trọng để phân biệt hai tình trạng này.
+
+Câu 90. Cơ chế bù trừ chính của cơ thể đối với nhiễm acid hô hấp là gì?
+A. Phổi tăng thông khí
+B. Thận tăng tái hấp thu và tạo mới bicarbonat
+C. Gan tăng chuyển hóa acid
+D. Các hệ đệm trong máu giải phóng H+
+Đáp án: B
+Giải thích: Vì nguyên nhân của vấn đề nằm ở phổi (không thể thải CO2​), phổi không thể tự bù trừ cho chính nó. Do đó, gánh nặng bù trừ thuộc về thận. Thận sẽ phản ứng với tình trạng tăng pCO2​ bằng cách tăng cường bài tiết H+ (dưới dạng NH4+​ và acid titratable) và tăng tái hấp thu HCO3−​, nhằm nâng nồng độ base trong máu lên để trung hòa bớt acid.
+
+Câu 91. Trong nhiễm acid hô hấp, nồng độ pO2​ máu thường:
+A. Tăng
+B. Giảm
+C. Không đổi
+D. Luôn ở mức bình thường
+Đáp án: B
+Giải thích: Nhiễm acid hô hấp là do giảm thông khí. Khi thông khí giảm, không chỉ việc thải CO2​ bị cản trở mà việc lấy oxy vào cũng bị ảnh hưởng. Do đó, tình trạng tăng pCO2​ thường đi kèm với giảm pO2​ (thiếu oxy máu).
+
+Câu 92. Bệnh lý thần kinh-cơ nào sau đây có thể gây ra nhiễm acid hô hấp do làm yếu các cơ hô hấp?
+A. Bệnh Parkinson
+B. Hội chứng Guillain-Barré hoặc bệnh nhược cơ
+C. Đau nửa đầu (Migraine)
+D. Bệnh Alzheimer
+Đáp án: B
+Giải thích: Cả hội chứng Guillain-Barré (viêm đa rễ dây thần kinh cấp tính) và bệnh nhược cơ (myasthenia gravis) đều có thể gây ra tình trạng yếu liệt lan rộng, bao gồm cả cơ hoành và các cơ liên sườn. Khi các cơ hô hấp bị yếu, bệnh nhân không thể tạo ra đủ lực để hít thở sâu và hiệu quả, dẫn đến giảm thông khí và nhiễm acid hô hấp.
+
+Câu 93. Một bệnh nhân bị nhiễm acid hô hấp mạn tính. Nếu tình trạng thiếu oxy mô trở nên nghiêm trọng, nó có thể gây ra thêm rối loạn nào, làm phức tạp thêm chẩn đoán?
+A. Nhiễm kiềm chuyển hóa
+B. Nhiễm kiềm hô hấp
+C. Nhiễm toan acid lactic
+D. Tăng carboxyhemoglobin
+Đáp án: C
+Giải thích: Tài liệu nêu rõ: "Giảm oxy mô do mức bão hòa oxy và PO2​ thấp cũng có thể gây nhiễm toan acid lactic, làm giảm thêm pH máu và phức tạp thêm các xét nghiệm chẩn đoán". Điều này tạo ra một rối loạn hỗn hợp: nhiễm acid hô hấp (từ bệnh phổi) và nhiễm acid chuyển hóa (từ thiếu oxy).
+
+Câu 94. Tại sao trong nhiễm acid hô hấp mạn, sự bù trừ của thận thường không thể đưa pH về hoàn toàn bình thường?
+A. Vì thận cũng bị tổn thương
+B. Vì kích thích từ pCO2​ cao lên thận có giới hạn
+C. Vì bệnh nhân thường bị mất nước
+D. Vì phổi sẽ tăng thông khí trở lại
+Đáp án: B
+Giải thích: Mặc dù thận bù trừ rất hiệu quả, cơ chế này cũng có giới hạn. Mức độ tái hấp thu bicarbonat của thận để đáp ứng với tình trạng tăng pCO2​ không phải là vô hạn. Do đó, trong hầu hết các trường hợp nhiễm acid hô hấp mạn, thận có thể đưa pH về gần khoảng dưới của giới hạn bình thường, nhưng hiếm khi đưa về được mức 7.4 hoàn hảo. Tài liệu cũng lưu ý "sự bù bởi thận sẽ không thể đưa pH về bình thường hiệu quả như trong nhiễm acid hô hấp cấp tính".
+
+Câu 95. Case lâm sàng: Một đứa trẻ vô tình nuốt phải một dị vật gây tắc nghẽn đường thở chính. Tình trạng này sẽ dẫn đến rối loạn kiềm-toan nào một cách nhanh chóng?
+A. Nhiễm acid chuyển hóa
+B. Nhiễm kiềm chuyển hóa
+C. Nhiễm acid hô hấp cấp
+D. Nhiễm kiềm hô hấp cấp
+Đáp án: C
+Giải thích: Tắc nghẽn đường thở đột ngột và nghiêm trọng sẽ ngăn cản không khí ra vào phổi. Bệnh nhân không thể thải CO2​, dẫn đến sự gia tăng nhanh chóng của pCO2​ trong máu và giảm pH. Đây là một ví dụ kinh điển của nhiễm acid hô hấp cấp tính.
+
+Câu 96. Tình trạng tăng Carboxyhemoglobin (HbCO) trong máu, ví dụ do ngộ độc khí than, có thể gây ra nhiễm acid hô hấp không?
+A. Có, vì HbCO làm giảm khả năng vận chuyển CO2​
+B. Có, vì nó được liệt kê là một nguyên nhân trong tài liệu
+C. Không, nó chỉ ảnh hưởng đến vận chuyển oxy
+D. Không, nó gây nhiễm kiềm hô hấp
+Đáp án: B
+Giải thích: Bảng 8.4 trong tài liệu liệt kê "Tăng carboxyhemoglobin" là một nguyên nhân của nhiễm acid hô hấp. Cơ chế có thể phức tạp, liên quan đến việc HbCO gây thiếu oxy mô nặng, bao gồm cả các cơ hô hấp và trung tâm hô hấp, dẫn đến suy giảm chức năng và giảm thông khí.
+
+Câu 97. Trong quá trình bù trừ của thận cho nhiễm acid hô hấp, sự tăng tái hấp thu HCO3−​ thường đi kèm với sự giảm nồng độ ion nào trong huyết thanh?
+A. Na+
+B. K+
+C. Cl−
+D. Mg2+
+Đáp án: C
+Giải thích: Để duy trì sự trung hòa điện tích, khi thận tăng cường giữ lại anion HCO3−​, nó phải tăng cường bài tiết một anion khác. Anion được trao đổi chủ yếu trong trường hợp này là Cl−. Do đó, nhiễm acid hô hấp mạn có bù trừ thường có đặc điểm là tăng HCO3−​ và giảm Cl− trong máu.
+
+Câu 98. Một bệnh nhân bị phù phổi cấp. Tình trạng này gây ra nhiễm acid hô hấp qua cơ chế nào?
+A. Ức chế trung tâm hô hấp
+B. Làm yếu cơ hoành
+C. Dịch trong phế nang cản trở trao đổi khí, gây ứ CO2​
+D. Gây co thắt phế quản
+Đáp án: C
+Giải thích: Phù phổi cấp là tình trạng dịch tràn vào các phế nang. Lớp dịch này tạo thành một rào cản vật lý, làm cho cả oxy và CO2​ khó khuếch tán giữa phế nang và máu. Sự cản trở đào thải CO2​ dẫn đến tăng pCO2​ và nhiễm acid hô hấp.
+
+Câu 99. Bù trừ của thận cho nhiễm acid hô hấp bắt đầu có hiệu quả sau bao lâu và đạt tối ưu sau bao lâu?
+A. Bắt đầu sau vài phút, tối ưu sau 1 giờ
+B. Bắt đầu sau 6-12 giờ, tối ưu sau 2-3 ngày
+C. Bắt đầu sau 24 giờ, tối ưu sau 1 tuần
+D. Bắt đầu ngay lập tức, tối ưu sau 24 giờ
+Đáp án: B
+Giải thích: Tài liệu nêu rõ rằng cơ chế bù trừ của thận cần thời gian để khởi động và phát huy hết tác dụng. Cụ thể, "Bù bởi phổi [thận] có hiệu quả sau 6 đến 12 h và đạt tác dụng tối ưu sau 2 đến 3 ngày, tối đa sau 5 ngày". (Lưu ý: có sự nhầm lẫn nhỏ trong văn bản gốc khi ghi "Bù bởi phổi", nhưng ngữ cảnh rõ ràng đang nói về bù của thận cho rối loạn hô hấp).
+
+Câu 100. Một giá trị pH máu hiếm khi dưới 7.3 và pH dưới 7.2 trong bối cảnh pCO2​ tăng cao thường là chỉ điểm cho tình trạng gì?
+A. Nhiễm acid hô hấp đơn thuần đã bù trừ hoàn toàn
+B. Lỗi kỹ thuật xét nghiệm
+C. Nhiễm acid hỗn hợp chuyển hóa và hô hấp
+D. Nhiễm acid hô hấp cấp chưa bù trừ
+Đáp án: C
+Giải thích: Các cơ chế bù trừ của cơ thể thường có thể giữ cho pH không giảm xuống mức quá thấp trong một rối loạn đơn thuần. Một giá trị pH rất thấp (ví dụ < 7.2) thường gợi ý rằng có nhiều hơn một quá trình gây toan đang diễn ra đồng thời. Trong trường hợp này, đó là sự kết hợp của nhiễm acid hô hấp (gây tăng pCO2​) và nhiễm acid chuyển hóa (gây giảm HCO3−​), cả hai cùng kéo pH xuống.
+
+3.4 Nhiễm Kiềm Hô Hấp
+Câu 101. Nhiễm kiềm hô hấp được định nghĩa là sự tăng pH máu do nguyên nhân tiên phát nào?
+A. Tăng HCO3−​
+B. Giảm HCO3−​
+C. Tăng pCO2​
+D. Giảm pCO2​
+Đáp án: D
+Giải thích: Nhiễm kiềm hô hấp là kết quả của tình trạng tăng thông khí phế nang (hyperventilation), làm cho cơ thể đào thải CO2​ nhanh hơn mức nó được sản xuất. Sự sụt giảm pCO2​ tiên phát này làm giảm nồng độ acid carbonic và do đó làm tăng pH máu.
+
+Câu 102. Nguyên nhân tâm lý nào sau đây là một trong những nguyên nhân phổ biến nhất gây ra nhiễm kiềm hô hấp cấp tính?
+A. Trầm cảm
+B. Rối loạn ám ảnh cưỡng chế
+C. Lo lắng, hốt hoảng, hoặc hysteria
+D. Rối loạn lưỡng cực
+Đáp án: C
+Giải thích: Các trạng thái cảm xúc mạnh như lo lắng, sợ hãi, hoặc một cơn hoảng loạn (panic attack) có thể kích thích trung tâm hô hấp một cách không chủ ý, gây ra nhịp thở nhanh và sâu (tăng thông khí). Điều này dẫn đến thải trừ quá mức CO2​ và gây ra nhiễm kiềm hô hấp cấp.
+
+Câu 103. Case lâm sàng: Một nhà leo núi vừa lên đến độ cao 4000 mét. Anh ta cảm thấy chóng mặt và thở nhanh. Khí máu động mạch của anh ta có khả năng nhất sẽ cho thấy:
+A. Nhiễm acid hô hấp
+B. Nhiễm acid chuyển hóa
+C. Nhiễm kiềm hô hấp
+D. Hoàn toàn bình thường
+Đáp án: C
+Giải thích: Ở độ cao lớn, áp suất riêng phần của oxy trong không khí thấp, dẫn đến tình trạng thiếu oxy (hypoxia). Để bù trừ cho sự thiếu hụt oxy này, cơ thể phản ứng bằng cách tăng thông khí. Việc tăng thông khí làm giảm pCO2​ và gây ra nhiễm kiềm hô hấp. Đây là một cơ chế thích nghi sinh lý.
+
+Câu 104. Bù trừ của thận đối với tình trạng nhiễm kiềm hô hấp kéo dài bao gồm những thay đổi nào?
+A. Tăng tái hấp thu HCO3−​ và tăng bài tiết H+
+B. Giảm tái hấp thu HCO3−​ và giảm bài tiết H+
+C. Tăng sản xuất amon
+D. Tăng tái hấp thu Cl−
+Đáp án: B
+Giải thích: Để bù cho tình trạng pH máu cao do nguyên nhân hô hấp, thận sẽ cố gắng làm giảm lượng base trong cơ thể. Thận thực hiện điều này bằng cách giảm tái hấp thu bicarbonat (thải HCO3−​ ra nước tiểu nhiều hơn) và giảm bài tiết ion hydro. Cả hai hành động này đều giúp đưa pH máu xuống gần mức bình thường.
+
+Câu 105. Case lâm sàng: Một bệnh nhân bị thuyên tắc phổi (nghẽn mạch phổi) lớn. Tình trạng thiếu oxy gây ra sẽ kích thích hô hấp và dẫn đến rối loạn kiềm-toan nào?
+A. Nhiễm acid hô hấp do phổi bị tắc
+B. Nhiễm kiềm hô hấp do tăng thông khí phản ứng
+C. Nhiễm acid chuyển hóa do thiếu oxy mô
+D. Không gây rối loạn kiềm-toan
+Đáp án: B
+Giải thích: Mặc dù thuyên tắc phổi làm cản trở trao đổi khí ở một phần phổi, phản ứng toàn thân thường là tăng thông khí mạnh mẽ do tình trạng thiếu oxy và kích thích các thụ thể ở phổi. Sự tăng thông khí này thường đủ mạnh để làm giảm pCO2​ toàn bộ, dẫn đến nhiễm kiềm hô hấp. Đây là một dấu hiệu lâm sàng quan trọng của thuyên tắc phổi.
+
+Câu 106. Trong nhiễm kiềm hô hấp, nồng độ Kali (K+) và Calci ion hóa (Ca2+) trong máu thường thay đổi như thế nào?
+A. Tăng K+, tăng Ca2+
+B. Giảm K+, giảm Ca2+
+C. Tăng K+, giảm Ca2+
+D. Giảm K+, tăng Ca2+
+Đáp án: B
+Giải thích: Trong tình trạng kiềm, H+ di chuyển ra khỏi tế bào và K+ di chuyển vào, gây hạ kali máu. Ngoài ra, pH tăng làm tăng sự gắn kết của calci với albumin, làm giảm nồng độ calci ion hóa (dạng hoạt động). Sự giảm calci ion hóa này là nguyên nhân gây ra các triệu chứng co cứng cơ, dị cảm quanh miệng và đầu chi (tetany) thường thấy trong nhiễm kiềm hô hấp cấp.
+
+Câu 107. Ngộ độc Salicylat (aspirin) ở giai đoạn đầu thường gây ra rối loạn kiềm-toan nào?
+A. Nhiễm acid chuyển hóa
+B. Nhiễm kiềm hô hấp
+C. Nhiễm acid hô hấp
+D. Nhiễm kiềm chuyển hóa
+Đáp án: B
+Giải thích: Salicylat có tác dụng kích thích trực tiếp lên trung tâm hô hấp ở hành não, bất kể tình trạng oxy hay pH của cơ thể. Sự kích thích này gây ra tăng thông khí và dẫn đến nhiễm kiềm hô hấp. Đây là rối loạn ban đầu và thường là chủ đạo ở người lớn. Sau đó, khi salicylat và các chất chuyển hóa của nó tích tụ, một tình trạng nhiễm acid chuyển hóa sẽ xuất hiện, tạo ra một rối loạn hỗn hợp.
+
+Câu 108. Một số bệnh gan mạn tính có thể gây ra nhiễm kiềm hô hấp.
+A. Đúng
+B. Sai
+Đáp án: A
+Giải thích: Tài liệu liệt kê "Bệnh gan mạn tính" là một trong những nguyên nhân gây nhiễm kiềm hô hấp. Cơ chế chưa được hiểu hoàn toàn nhưng có thể liên quan đến sự tích tụ các chất (như amoniac, progesteron) có khả năng kích thích trung tâm hô hấp
+
+Câu 109. Nước tiểu của bệnh nhân bị nhiễm kiềm hô hấp có bù trừ của thận thường có đặc điểm gì?
+A. Rất acid (pH < 5)
+B. Kiềm (pH > 7)
+C. Chứa nhiều ceton
+D. Chứa nhiều protein
+Đáp án: B
+Giải thích: Để bù trừ cho tình trạng kiềm máu, thận sẽ tăng cường bài tiết bicarbonat (HCO3−​). Sự hiện diện của một lượng lớn base bicarbonat trong nước tiểu sẽ làm cho nước tiểu có tính kiềm.
+
+Câu 110. So sánh kết quả xét nghiệm của nhiễm kiềm hô hấp và nhiễm acid chuyển hóa tăng clo máu, chúng có điểm chung nào?
+A. Cả hai đều có pH máu tăng
+B. Cả hai đều có pCO2​ giảm
+C. Cả hai đều có nồng độ HCO3−​ giảm và Cl− tăng
+D. Cả hai đều có khoảng trống anion tăng
+Đáp án: C
+Giải thích: Trong nhiễm kiềm hô hấp có bù, thận thải HCO3−​ và giữ lại Cl−, dẫn đến HCO3−​ giảm và Cl− tăng. Trong nhiễm acid chuyển hóa tăng clo máu (ví dụ tiêu chảy), nguyên nhân chính là mất HCO3−​ và thận cũng giữ lại Cl− để bù. Do đó, cả hai đều có thể có HCO3−​ giảm và Cl− tăng. Điểm khác biệt mấu chốt để phân biệt chúng là pH và pCO2​: pH tăng và pCO2​ giảm trong nhiễm kiềm hô hấp, trong khi pH giảm và pCO2​ cũng giảm (để bù trừ) trong nhiễm acid chuyển hóa.
+
+Phần IV: Các Rối Loạn Kiềm-Toan Phức Tạp và Hỗn Hợp
+Câu 111. Một kết quả khí máu động mạch cho thấy pH = 7.40, pCO2​ = 20 mmHg, HCO3−​ = 12 mmol/L. Diễn giải nào sau đây là chính xác nhất?
+A. Bệnh nhân hoàn toàn bình thường
+B. Nhiễm acid chuyển hóa đã được bù trừ hoàn toàn
+C. Nhiễm kiềm hô hấp đã được bù trừ hoàn toàn
+D. Rối loạn hỗn hợp: nhiễm kiềm hô hấp và nhiễm acid chuyển hóa
+Đáp án: D
+Giải thích: Một giá trị pH bình thường (7.40) nhưng đi kèm với các chỉ số hô hấp (pCO2​ = 20) và chuyển hóa (HCO3−​ = 12) bất thường nghiêm trọng là một dấu hiệu mạnh mẽ của một rối loạn hỗn hợp. Ở đây, có một tình trạng nhiễm kiềm hô hấp tiên phát (gây giảm pCO2​ mạnh) và một tình trạng nhiễm acid chuyển hóa tiên phát (gây giảm HCO3−​ mạnh). Hai rối loạn này đối nghịch nhau và "triệt tiêu" ảnh hưởng của nhau lên pH, tạo ra một giá trị pH giả tạo bình thường.
+
+Câu 112. Case lâm sàng: Một bệnh nhân bị ngộ độc aspirin (salicylat) được đưa vào viện. Kết quả khí máu nào sau đây phản ánh đúng nhất rối loạn hỗn hợp điển hình của tình trạng này ở người lớn?
+A. pH 7.20, pCO2​ 60 mmHg, HCO3−​ 24 mmol/L
+B. pH 7.55, pCO2​ 48 mmHg, HCO3−​ 40 mmol/L
+C. pH 7.42, pCO2​ 22 mmHg, HCO3−​ 14 mmol/L
+D. pH 7.38, pCO2​ 40 mmHg, HCO3−​ 24 mmol/L
+Đáp án: C
+Giải thích: Ngộ độc salicylat ở người lớn gây ra một rối loạn hỗn hợp kinh điển: nhiễm kiềm hô hấp (do kích thích trực tiếp trung tâm hô hấp, làm giảm pCO2​) và nhiễm acid chuyển hóa (do tích tụ acid salicylic và các chất chuyển hóa khác, làm giảm HCO3−​ và tăng AG). Kết quả là pH có thể gần bình thường, nhưng pCO2​ và HCO3−​ đều giảm đáng kể. Lựa chọn C thể hiện đúng hình ảnh này.
+
+Câu 113. Case lâm sàng: Một bệnh nhân bị ngừng tim-phổi (cardiopulmonary arrest). Ngay sau khi ngừng tuần hoàn, loại rối loạn kiềm-toan hỗn hợp nào có khả năng xảy ra nhất?
+A. Nhiễm kiềm hô hấp và nhiễm kiềm chuyển hóa
+B. Nhiễm acid hô hấp và nhiễm acid chuyển hóa
+C. Nhiễm acid hô hấp và nhiễm kiềm chuyển hóa
+D. Nhiễm kiềm hô hấp và nhiễm acid chuyển hóa
+Đáp án: B
+Giải thích: Khi ngừng thở, bệnh nhân không thể thải CO2​, dẫn đến nhiễm acid hô hấp cấp tính. Đồng thời, do ngừng tuần hoàn, các mô trong cơ thể không nhận được oxy, chúng chuyển sang chuyển hóa yếm khí và sản xuất một lượng lớn acid lactic, gây ra nhiễm acid chuyển hóa nặng. Sự kết hợp của hai quá trình gây toan này sẽ làm pH giảm xuống rất thấp một cách nhanh chóng.
+
+Câu 114. Case lâm sàng: Một bệnh nhân COPD (nhiễm acid hô hấp mạn) bắt đầu được điều trị bằng thuốc lợi tiểu mạnh (ví dụ: furosemide) để điều trị suy tim. Tình trạng này có thể dẫn đến rối loạn hỗn hợp nào?
+A. Nhiễm acid hô hấp và nhiễm acid chuyển hóa
+B. Nhiễm kiềm hô hấp và nhiễm kiềm chuyển hóa
+C. Nhiễm acid hô hấp và nhiễm kiềm chuyển hóa
+D. Nhiễm kiềm hô hấp và nhiễm acid chuyển hóa
+Đáp án: C
+Giải thích: Bệnh nhân đã có sẵn tình trạng nhiễm acid hô hấp mạn do COPD. Việc sử dụng lợi tiểu mạnh gây mất H+ và K+ qua nước tiểu, dẫn đến một tình trạng nhiễm kiềm chuyển hóa do điều trị. Kết quả là một rối loạn hỗn hợp của nhiễm acid hô hấp và nhiễm kiềm chuyển hóa. Trong trường hợp này, pCO2​ sẽ tăng cao (do bệnh phổi) và HCO3−​ cũng sẽ tăng rất cao (do cả bù trừ của thận cho bệnh phổi và do tác dụng của lợi tiểu).
+
+Câu 115. Một bệnh nhân đái tháo đường bị nhiễm toan ceton (nhiễm acid chuyển hóa) và sau đó bị viêm phổi nặng gây suy hô hấp. pH máu của bệnh nhân này sẽ như thế nào?
+A. Tăng rất cao
+B. Giảm rất thấp
+C. Gần như bình thường
+D. Không thể dự đoán
+Đáp án: B
+Giải thích: Đây là một trường hợp rối loạn hỗn hợp gồm hai quá trình gây toan. Nhiễm toan ceton là nhiễm acid chuyển hóa. Viêm phổi nặng gây suy hô hấp dẫn đến ứ CO2​, gây nhiễm acid hô hấp. Khi hai rối loạn cùng gây toan xảy ra đồng thời, chúng sẽ cộng hưởng tác động và làm cho pH máu giảm xuống mức cực kỳ thấp và nguy hiểm đến tính mạng.
+
+Câu 116. Để đánh giá sự bù trừ của hô hấp cho một rối loạn chuyển hóa, người ta thường dùng công thức Winter's: pCO2​ mong đợi = 1.5×[HCO3−​]+8±2. Nếu pCO2​ đo được cao hơn đáng kể so với pCO2​ mong đợi, điều này gợi ý sự hiện diện của tình trạng nào đi kèm?
+A. Nhiễm kiềm hô hấp đồng thời
+B. Nhiễm acid hô hấp đồng thời
+C. Bù trừ quá mức
+D. Lỗi kỹ thuật
+Đáp án: B
+Giải thích: Công thức Winter's dự đoán mức độ giảm pCO2​ mà phổi cần đạt được để bù trừ cho nhiễm acid chuyển hóa. Nếu pCO2​ thực tế cao hơn mức dự kiến, điều đó có nghĩa là phổi đã không thể giảm thông khí đủ mức, hoặc có một vấn đề khác đang làm tăng pCO2​. Vấn đề đó chính là một tình trạng nhiễm acid hô hấp đang xảy ra đồng thời.
+
+Câu 117. Ngược lại với câu trên, trong một ca nhiễm acid chuyển hóa, nếu pCO2​ đo được thấp hơn đáng kể so với pCO2​ mong đợi theo công thức Winter's, điều này gợi ý sự có mặt của tình trạng nào đi kèm?
+A. Nhiễm kiềm hô hấp đồng thời
+B. Nhiễm acid hô hấp đồng thời
+C. Suy thận
+D. Ngộ độc CO
+Đáp án: A
+Giải thích: Nếu pCO2​ thực tế thấp hơn mức bù trừ dự kiến, điều đó có nghĩa là có một yếu tố khác đang kích thích phổi tăng thông khí mạnh hơn bình thường. Yếu tố đó chính là một tình trạng nhiễm kiềm hô hấp tiên phát đang xảy ra đồng thời (ví dụ: do đau, lo lắng, hoặc một chất kích thích hô hấp như salicylat).
+
+Câu 118. Case lâm sàng: Một bệnh nhân bị suy gan nặng và đang được điều trị bằng lợi tiểu. Bệnh nhân có biểu hiện thở nhanh. Rối loạn hỗn hợp có khả năng xảy ra nhất là:
+A. Nhiễm acid hô hấp và nhiễm acid chuyển hóa
+B. Nhiễm kiềm hô hấp và nhiễm kiềm chuyển hóa
+C. Nhiễm acid hô hấp và nhiễm kiềm chuyển hóa
+D. Nhiễm kiềm hô hấp và nhiễm acid chuyển hóa
+Đáp án: B
+Giải thích: Suy gan nặng có thể gây nhiễm kiềm hô hấp do các chất độc không được chuyển hóa kích thích trung tâm hô hấp. Việc dùng lợi tiểu gây ra nhiễm kiềm chuyển hóa. Do đó, bệnh nhân này có khả năng bị rối loạn hỗn hợp của hai quá trình gây kiềm, làm cho pH máu có thể tăng rất cao.
+
+Câu 119. Trong một ca nhiễm kiềm chuyển hóa, sự bù trừ của hô hấp là giảm thông khí để tăng pCO2​. Mức tăng pCO2​ thường bị giới hạn. Nếu pCO2​ tăng lên rất cao (ví dụ > 60 mmHg), điều này gợi ý sự có mặt của tình trạng nào đi kèm?
+A. Nhiễm kiềm hô hấp đồng thời
+B. Nhiễm acid hô hấp đồng thời
+C. Bù trừ hô hấp rất tốt
+D. Ngộ độc oxy
+Đáp án: B
+Giải thích: Sự bù trừ của hô hấp cho nhiễm kiềm chuyển hóa thường yếu, và pCO2​ hiếm khi tăng quá 55-60 mmHg vì nguy cơ thiếu oxy. Nếu pCO2​ cao hơn mức này, rất có thể bệnh nhân không chỉ đang bù trừ mà còn có một bệnh lý gây giảm thông khí tiên phát, tức là một tình trạng nhiễm acid hô hấp đang xảy ra đồng thời.
+
+Câu 120. Case lâm sàng: Một bệnh nhân 20 tuổi nhập viện vì nôn ói nhiều sau khi uống rượu. Khí máu cho thấy: pH 7.58, pCO2​ 45 mmHg, HCO3−​ 40 mmol/L, AG 18 mmol/L. Diễn giải nào là phù hợp nhất?
+A. Nhiễm kiềm chuyển hóa đơn thuần
+B. Rối loạn ba (triple disorder): Nhiễm kiềm chuyển hóa, nhiễm acid chuyển hóa AG tăng, và nhiễm acid hô hấp
+C. Rối loạn hỗn hợp: Nhiễm kiềm chuyển hóa và nhiễm acid chuyển hóa AG tăng
+D. Rối loạn hỗn hợp: Nhiễm kiềm chuyển hóa và nhiễm kiềm hô hấp
+Đáp án: C
+Giải thích: Bệnh nhân có tình trạng kiềm máu nặng (pH 7.58) với HCO3−​ rất cao (40), rõ ràng là có nhiễm kiềm chuyển hóa (do nôn ói). Tuy nhiên, khoảng trống anion (AG) cũng tăng (18 mmol/L). Điều này chỉ ra sự có mặt của một tình trạng nhiễm acid chuyển hóa AG tăng đồng thời (có thể là nhiễm toan ceton do rượu). Hai rối loạn này cùng tồn tại.
+
+Câu 121. Một bệnh nhân bị đái tháo đường có sung huyết phổi cấp. Đây là ví dụ về loại rối loạn hỗn hợp nào?
+A. Nhiễm acid hô hấp và nhiễm kiềm chuyển hóa
+B. Nhiễm kiềm hô hấp và nhiễm acid chuyển hóa
+C. Nhiễm acid chuyển hóa tiên phát với mất bù hô hấp
+D. Nhiễm acid và kiềm hô hấp
+Đáp án: C
+Giải thích: Tài liệu mô tả đây là một ví dụ về "nhiễm acid chuyển hóa tiên phát với mất bù hô hấp gây nhiễm acid hỗn hợp". Điều này có nghĩa là bệnh nhân có nhiễm acid chuyển hóa (do đái tháo đường), và thay vì bù trừ bằng cách tăng thông khí, bệnh nhân lại bị suy hô hấp (do sung huyết phổi), gây ra thêm một tình trạng nhiễm acid hô hấp.
+
+Câu 122. Một bệnh nhân đang được thông khí nhân tạo và dùng lợi tiểu. pH máu có thể rất cao. Đây là sự phối hợp của hai rối loạn nào?
+A. Nhiễm acid hô hấp và nhiễm kiềm chuyển hóa
+B. Nhiễm kiềm hô hấp và nhiễm kiềm chuyển hóa
+C. Nhiễm kiềm hô hấp và nhiễm acid chuyển hóa
+D. Nhiễm acid hô hấp và nhiễm acid chuyển hóa
+Đáp án: B
+Giải thích: Thông khí nhân tạo quá mức có thể gây nhiễm kiềm hô hấp. Việc sử dụng lợi tiểu có thể gây nhiễm kiềm chuyển hóa. Sự kết hợp của hai quá trình gây kiềm này sẽ dẫn đến một tình trạng kiềm máu rất nặng.
+
+Câu 123. Ở trẻ nhỏ bị ngộ độc salicylat, rối loạn nào thường chiếm ưu thế hơn so với người lớn?
+A. Nhiễm kiềm hô hấp
+B. Nhiễm acid chuyển hóa
+C. Cả hai đều không xảy ra
+D. Nhiễm kiềm chuyển hóa
+Đáp án: B
+Giải thích: Tài liệu lưu ý rằng "Ở trẻ nhỏ, nhiễm acid chuyển hóa sẽ là chủ yếu, trong khi trẻ lớn và người lớn thì nhiễm kiềm hô hấp sẽ là chủ đạo". Điều này có thể do khả năng chuyển hóa và bài tiết salicylat ở trẻ em khác với người lớn, dẫn đến sự tích tụ acid nhanh hơn.
+
+Câu 124. Một bệnh nhân bị bệnh thận và tăng thông khí vì suy gan. Đây là ví dụ về sự kết hợp của hai rối loạn nào?
+A. Nhiễm acid hô hấp và nhiễm kiềm chuyển hóa
+B. Nhiễm kiềm hô hấp và nhiễm acid chuyển hóa
+C. Nhiễm acid chuyển hóa và nhiễm acid hô hấp
+D. Nhiễm kiềm chuyển hóa và nhiễm kiềm hô hấp
+Đáp án: B
+Giải thích: Bệnh thận có thể gây ra nhiễm acid chuyển hóa (do ứ đọng acid). Suy gan có thể gây tăng thông khí, dẫn đến nhiễm kiềm hô hấp. Sự kết hợp của hai tình trạng này được tài liệu đề cập là một ví dụ của rối loạn hỗn hợp.
+
+Câu 125. Dấu hiệu nào sau đây KHÔNG phải là một gợi ý của rối loạn kiềm-toan hỗn hợp?
+A. pH bình thường với pCO2​ và HCO3−​ bất thường
+B. Sự bù trừ đưa pH ra xa hơn mức bình thường
+C. pCO2​ và HCO3−​ thay đổi cùng chiều (cùng tăng hoặc cùng giảm)
+D. Sự bù trừ lớn hơn hoặc nhỏ hơn mức dự kiến
+Đáp án: C
+Giải thích: Trong các rối loạn đơn thuần có bù trừ, pCO2​ và HCO3−​ luôn thay đổi cùng chiều. Ví dụ, trong nhiễm acid chuyển hóa, HCO3−​ giảm và pCO2​ cũng giảm để bù trừ. Trong nhiễm acid hô hấp, pCO2​ tăng và HCO3−​ cũng tăng để bù trừ. Do đó, sự thay đổi cùng chiều là đặc điểm của bù trừ, không phải của rối loạn hỗn hợp. Các lựa chọn A, B, D đều là những dấu hiệu kinh điển của rối loạn hỗn hợp.
+
+Phần V: Phân Tích Xét Nghiệm 
+5.1 Thu Thập, Vận Chuyển Mẫu và Sai Số
+Câu 126. Khi lấy máu động mạch để làm xét nghiệm khí máu, tại sao không nên tạo áp lực âm (hút mạnh piston)?
+A. Vì sẽ làm tăng nguy cơ vỡ hồng cầu
+B. Vì sẽ làm giảm lượng khí trong máu, gây pO2​ và pCO2​ giảm giả tạo
+C. Vì sẽ làm tăng nồng độ heparin trong mẫu
+D. Vì sẽ gây đau nhiều hơn cho bệnh nhân
+Đáp án: B
+Giải thích: Tài liệu cảnh báo rằng việc tạo áp lực âm mạnh có thể làm cho các khí hòa tan trong máu thoát ra khỏi dung dịch và đi vào khoảng không được tạo ra trong bơm tiêm. Điều này làm giảm áp lực riêng phần của cả O2​ và CO2​ trong mẫu, dẫn đến kết quả sai lệch. Máu động mạch nên được để tự chảy vào bơm tiêm theo áp lực của động mạch.
+
+Câu 127. Nếu một mẫu máu động mạch bị để tiếp xúc với không khí (ví dụ có bọt khí lớn trong bơm tiêm) trước khi phân tích, kết quả sẽ bị ảnh hưởng như thế nào?
+A. pO2​ tăng, pCO2​ giảm, pH tăng
+B. pO2​ giảm, pCO2​ tăng, pH giảm
+C. pO2​ tăng, pCO2​ tăng, pH giảm
+D. pO2​ giảm, pCO2​ giảm, pH tăng
+Đáp án: A
+Giải thích: Không khí có pO2​ cao (khoảng 150 mmHg) và pCO2​ rất thấp (gần 0). Do đó, khi máu tiếp xúc với không khí, oxy sẽ khuếch tán từ không khí vào máu (làm tăng pO2​), và CO2​ sẽ khuếch tán từ máu ra không khí (làm giảm pCO2​). Việc giảm pCO2​ sẽ làm tăng pH. Sự sai lệch này đặc biệt nghiêm trọng đối với mẫu máu tĩnh mạch có pO2​ ban đầu thấp.
+
+Câu 128. Tại sao mẫu máu làm xét nghiệm khí máu cần được vận chuyển trong đá vụn (khoảng 4°C) và phân tích nhanh chóng?
+A. Để ngăn ngừa đông máu
+B. Để làm tăng độ hòa tan của khí
+C. Để làm chậm quá trình chuyển hóa của tế bào máu, ngăn ngừa giảm pO2​ và tăng pCO2​
+D. Để bảo vệ bơm tiêm không bị vỡ
+Đáp án: C
+Giải thích: Ngay cả trong môi trường kỵ khí, các tế bào máu (đặc biệt là bạch cầu và tiểu cầu) vẫn tiếp tục chuyển hóa, tiêu thụ oxy và sản xuất CO2​. Quá trình này làm giảm pO2​ và tăng pCO2​ trong mẫu. Việc làm lạnh mẫu đến 4°C sẽ làm chậm đáng kể tốc độ chuyển hóa này, giúp bảo quản mẫu tốt hơn trong thời gian chờ phân tích. Mẫu nên được phân tích trong vòng 15 phút.
+
+Câu 129. Việc sử dụng quá nhiều chất chống đông heparin dạng lỏng có thể gây ra sai số nào?
+A. Tăng pCO2​ giả tạo
+B. Giảm các chỉ số do hiệu ứng pha loãng và do heparin có tính acid
+C. Gây đông máu trong bơm tiêm
+D. Làm tăng pO2​ giả tạo
+Đáp án: B
+Giải thích: Heparin dạng lỏng có pH acid và pCO2​ thấp. Nếu lượng heparin trong bơm tiêm quá lớn so với lượng máu, nó sẽ pha loãng mẫu máu, làm giảm nồng độ HCO3−​ và các thành phần khác. Đồng thời, tính acid của heparin có thể làm giảm pH và pCO2​ của mẫu một cách giả tạo. Tốt nhất là chỉ tráng bơm tiêm bằng heparin và loại bỏ hết phần thừa.
+
+Câu 130. Khi lấy máu tĩnh mạch để phân tích khí máu, tại sao không nên buộc garo quá lâu hoặc yêu cầu bệnh nhân nắm chặt tay?
+A. Vì sẽ làm máu chảy quá nhanh
+B. Vì sẽ làm tăng nguy cơ nhiễm trùng
+C. Vì ứ máu và vận cơ sẽ làm giảm pO2​, tăng pCO2​ và giảm pH tại chỗ
+D. Vì sẽ làm loãng mẫu máu
+Đáp án: C
+Giải thích: Buộc garo lâu gây ứ đọng máu tĩnh mạch, làm tăng chiết xuất oxy và tích tụ các sản phẩm chuyển hóa acid tại vùng lấy máu. Việc nắm chặt tay (vận cơ) cũng làm tăng tiêu thụ oxy và sản xuất CO2​ và acid lactic. Tất cả những điều này làm cho mẫu máu tĩnh mạch lấy được không còn phản ánh đúng tình trạng toàn thân của bệnh nhân, với kết quả là pO2​ thấp hơn, pCO2​ cao hơn và pH thấp hơn thực tế.
+
+Câu 131. Khi lấy máu mao mạch ở gót chân trẻ sơ sinh, tại sao cần phải lau bỏ giọt máu đầu tiên?
+A. Vì giọt đầu tiên thường bị đông
+B. Vì giọt đầu tiên chứa dịch mô, làm sai lệch kết quả
+C. Vì giọt đầu tiên có nhiệt độ thấp hơn
+D. Vì giọt đầu tiên chứa nhiều vi khuẩn
+Đáp án: B
+Giải thích: Vết chích ngoài việc làm vỡ mao mạch còn làm tổn thương các tế bào và mô xung quanh, giải phóng dịch mô. Dịch mô có thành phần điện giải và khí khác với máu, do đó nếu lẫn vào mẫu sẽ làm sai lệch kết quả. Việc lau bỏ giọt máu đầu tiên giúp đảm bảo mẫu thu được chủ yếu là máu mao mạch.
+
+Câu 132. Tình trạng lo lắng, sợ hãi của bệnh nhân trong lúc lấy máu có thể ảnh hưởng đến kết quả khí máu như thế nào?
+A. Gây ra tình trạng nhiễm acid hô hấp giả tạo
+B. Gây ra tình trạng nhiễm kiềm hô hấp thực sự tại thời điểm lấy máu
+C. Không ảnh hưởng đến kết quả
+D. Làm giảm nồng độ hemoglobin
+Đáp án: B
+Giải thích: Lo lắng và đau đớn có thể khiến bệnh nhân thở nhanh và sâu hơn (tăng thông khí). Đây là một phản ứng sinh lý thực sự, làm thải trừ CO2​ và gây ra tình trạng nhiễm kiềm hô hấp. Kết quả khí máu sẽ phản ánh tình trạng này tại thời điểm lấy máu, chứ không phải tình trạng nền của bệnh nhân. Do đó, cần trấn an bệnh nhân trước khi lấy máu.
+
+Câu 133. Tại sao cần phải trộn kỹ mẫu máu ngay sau khi lấy và trước khi đưa vào máy phân tích?
+A. Để kích hoạt chất chống đông
+B. Để ngăn ngừa sự lắng đọng của hồng cầu, vì huyết tương và hồng cầu có pH khác nhau
+C. Để làm ấm mẫu máu lên nhiệt độ phòng
+D. Để loại bỏ các bọt khí nhỏ
+Đáp án: B
+Giải thích: Hồng cầu có xu hướng lắng xuống đáy bơm tiêm nếu để yên. Tài liệu lưu ý rằng "Huyết tương kiềm hơn máu toàn phần". Nếu không trộn kỹ, máy có thể hút phải phần huyết tương ở trên (có pH cao hơn) hoặc phần hồng cầu lắng ở dưới, dẫn đến kết quả không chính xác. Việc xoay tròn bơm tiêm giữa hai lòng bàn tay giúp đảm bảo mẫu được đồng nhất.
+
+Câu 134. Việc sử dụng ống chân không (vacutainer) để lấy máu làm khí máu không được khuyến khích vì:
+A. Ống chân không quá đắt
+B. Áp lực âm trong ống có thể làm khí thoát ra khỏi mẫu máu
+C. Ống chân không không chứa heparin
+D. Ống chân không dễ bị vỡ
+Đáp án: B
+Giải thích: Tương tự như việc hút mạnh piston, áp lực âm mạnh của ống chân không có thể làm giảm áp suất trong mẫu máu, khiến các khí hòa tan (O2​, CO2​) thoát ra khỏi dung dịch, dẫn đến kết quả thấp giả tạo. Do đó, nên ưu tiên dùng bơm kim tiêm thông thường.
+
+Câu 135. Một mẫu máu được gửi đến phòng xét nghiệm mà không được đậy nắp kín. Điều này sẽ gây ra sai số tương tự như sai số nào?
+A. Sai số do có bọt khí trong mẫu
+B. Sai số do chậm làm xét nghiệm
+C. Sai số do dùng quá nhiều heparin
+D. Sai số do buộc garo lâu
+Đáp án: A
+Giải thích: Mẫu không đậy nắp kín sẽ tiếp xúc trực tiếp với không khí xung quanh. Điều này cho phép sự trao đổi khí xảy ra: O2​ từ không khí đi vào mẫu và CO2​ từ mẫu đi ra không khí, dẫn đến tăng pO2​ và giảm pCO2​ giả tạo. Đây chính là cơ chế sai số giống hệt như khi có bọt khí trong bơm tiêm.
+
+5.2 Nguyên Lý Các Phương Pháp Đo Lường
+Câu 136. Phương pháp đo pH trong máy phân tích khí máu dựa trên nguyên lý nào?
+A. Ampe kế (Amperometry)
+B. Quang phổ (Spectrophotometry)
+C. Điện thế (Potentiometry)
+D. Sắc ký (Chromatography)
+Đáp án: C
+Giải thích: Việc đo pH (nồng độ ion H+) được thực hiện bằng phương pháp đo điện thế. Phương pháp này dựa trên việc đo sự chênh lệch điện thế giữa một điện cực chỉ thị (có màng thủy tinh nhạy cảm với H+) và một điện cực tham chiếu (có điện thế không đổi) khi chúng được nhúng vào mẫu máu. Sự chênh lệch điện thế này tỷ lệ với logarit nồng độ H+, theo phương trình Nernst.
+
+Câu 137. Điện cực dùng để đo pCO2​ (điện cực Severinghaus) thực chất là một dạng cải tiến của điện cực nào?
+A. Điện cực đo pO2​
+B. Điện cực đo pH
+C. Điện cực đo Natri
+D. Điện cực đo Calci
+Đáp án: B
+Giải thích: Điện cực Severinghaus là một điện cực đo pH thông minh. Nó có một màng đặc biệt chỉ cho khí CO2​ đi qua. Khi CO2​ từ mẫu máu khuếch tán qua màng, nó sẽ phản ứng với một lớp dung dịch đệm bicarbonat bên trong điện cực, tạo ra H+. Điện cực pH nằm bên trong sẽ đo sự thay đổi pH gây ra bởi lượng H+ này. Sự thay đổi pH đó tỷ lệ thuận với pCO2​ trong mẫu.
+
+Câu 138. Phương pháp đo pO2​ trong máy phân tích khí máu (điện cực Clark) hoạt động dựa trên nguyên lý nào?
+A. Đo dòng điện sinh ra do sự khử oxy tại cực âm
+B. Đo sự thay đổi điện thế do oxy gây ra
+C. Đo sự thay đổi màu sắc của hemoglobin
+D. Đo sự thay đổi độ dẫn điện của mẫu
+Đáp án: A
+Giải thích: Việc đo pO2​ dựa trên phương pháp ampe kế. Một điện thế không đổi được đặt vào giữa hai điện cực. Oxy từ mẫu máu khuếch tán qua một màng và bị khử tại cực âm bạch kim. Phản ứng khử này tạo ra một dòng điện nhỏ. Cường độ của dòng điện này tỷ lệ thuận trực tiếp với áp lực riêng phần của oxy (pO2​) trong mẫu.
+
+Câu 139. Phương trình Nernst mô tả mối quan hệ giữa:
+A. Dòng điện và nồng độ chất
+B. Độ hấp thụ ánh sáng và nồng độ chất
+C. Chênh lệch điện thế qua màng và nồng độ (hoạt độ) của ion
+D. Áp suất và thể tích của khí
+Đáp án: C
+Giải thích: Phương trình Nernst là nền tảng của phương pháp đo điện thế. Nó cho thấy rằng lực điện động (chênh lệch điện thế) sinh ra tại một màng chọn lọc ion tỷ lệ với logarit của tỷ lệ nồng độ (chính xác hơn là hoạt độ) của ion đó ở hai bên màng. Đây là nguyên lý được áp dụng để đo pH và các ion khác.
+
+Câu 140. Trong các điện cực đo khí máu, điện cực nào sử dụng màng làm bằng thủy tinh nhạy cảm với ion?
+A. Điện cực đo pO2​
+B. Điện cực đo pCO2​
+C. Điện cực đo pH
+D. Điện cực tham chiếu Calomel
+Đáp án: C
+Giải thích: Màng thủy tinh đặc biệt có khả năng trao đổi ion H+ với dung dịch, tạo ra một sự chênh lệch điện thế có thể đo được. Đây là thành phần cốt lõi của điện cực chỉ thị dùng để đo pH. Điện cực pCO2​ sử dụng màng thấm khí, và điện cực pO2​ sử dụng màng thấm oxy.
+
+Câu Hỏi Tổng Hợp và So Sánh
+Câu 141. So sánh vai trò của hệ đệm bicarbonat và hemoglobin, khẳng định nào sau đây là đúng?
+A. Hemoglobin là hệ đệm ngoại bào chính, bicarbonat là hệ đệm nội bào chính.
+B. Bicarbonat phản ứng nhanh hơn hemoglobin.
+C. Hiệu quả đệm của hemoglobin liên quan đến trạng thái oxy hóa của nó, trong khi bicarbonat được điều hòa bởi phổi và thận.
+D. Cả hai đều có pK lý tưởng cho việc đệm ở pH 7.4.
+Đáp án: C
+Giải thích: Đây là sự khác biệt cơ bản. Khả năng đệm của Hb thay đổi khi nó gắn hay nhả oxy (hiệu ứng Haldane/Bohr). Trong khi đó, sức mạnh của hệ bicarbonat đến từ việc nó là một hệ thống mở, có thể được điều chỉnh bởi hai cơ quan khác nhau. pK của bicarbonat (6.1) không lý tưởng, trong khi pK của Hb (~7.2) thì tốt hơn.
+
+Câu 142. Một bệnh nhân có pH 7.25. Để xác định đây là nhiễm acid hô hấp hay chuyển hóa, thông số tiếp theo cần xem xét là gì?
+A. pO2​ và sO2​
+B. pCO2​ và HCO3−​
+C. Khoảng trống anion và nồng độ clo
+D. Nồng độ kali và natri
+Đáp án: B
+Giải thích: Sau khi xác định có tình trạng nhiễm acid (pH < 7.35), bước tiếp theo là xác định nguyên nhân. Nếu nguyên nhân là do hô hấp, pCO2​ sẽ tăng. Nếu nguyên nhân là do chuyển hóa, HCO3−​ sẽ giảm. Do đó, cần phải xem xét cả hai thông số này để xác định rối loạn tiên phát.
+
+Câu 143. Tình trạng nào sau đây KHÔNG phải là nguyên nhân gây ra nhiễm kiềm hô hấp?
+A. Có thai
+B. Sốt cao
+C. Thể dục
+D. Gây mê toàn thân
+Đáp án: D
+Giải thích: Có thai, sốt, và thể dục đều là các trạng thái tăng chuyển hóa hoặc có sự thay đổi hormone (progesterone khi có thai) kích thích tăng thông khí, dẫn đến nhiễm kiềm hô hấp. Ngược lại, gây mê toàn thân thường ức chế trung tâm hô hấp, làm giảm thông khí và có nguy cơ gây ra nhiễm acid hô hấp.
+
+Câu 144. Một người sống ở vùng đồng bằng di chuyển đến Denver (vùng cao). Sau vài ngày, kết quả khí máu của họ sẽ thay đổi như thế nào so với ban đầu?
+A. pO2​ giảm, pCO2​ giảm, HCO3−​ giảm, pH gần bình thường
+B. pO2​ giảm, pCO2​ tăng, HCO3−​ tăng, pH giảm
+C. pO2​ tăng, pCO2​ giảm, HCO3−​ giảm, pH tăng
+D. Tất cả các thông số đều không đổi
+Đáp án: A
+Giải thích: Ban đầu, tình trạng thiếu oxy ở vùng cao sẽ gây tăng thông khí, dẫn đến nhiễm kiềm hô hấp cấp (pO2​ giảm, pCO2​ giảm, pH tăng). Sau vài ngày, thận sẽ bù trừ bằng cách tăng bài tiết HCO3−​, làm cho nồng độ HCO3−​ giảm xuống. Kết quả là một tình trạng nhiễm kiềm hô hấp mạn có bù trừ, với pO2​ và pCO2​ vẫn thấp, nhưng HCO3−​ cũng đã giảm và pH đã trở về gần mức bình thường.
+
+Câu 145. Trong các rối loạn sau, rối loạn nào có khả năng gây ra sự thay đổi lớn nhất và nhanh nhất đối với pH máu nếu không được bù trừ?
+A. Nhiễm kiềm chuyển hóa mạn
+B. Nhiễm acid hô hấp mạn
+C. Nhiễm acid chuyển hóa cấp (ví dụ: nhiễm toan lactic nặng)
+D. Nhiễm kiềm hô hấp mạn
+Đáp án: C
+Giải thích: Nhiễm acid chuyển hóa cấp do sản xuất ồ ạt một lượng lớn acid (như acid lactic trong sốc) có thể làm cạn kiệt nhanh chóng hệ đệm bicarbonat, gây ra sự sụt giảm pH nghiêm trọng và nhanh chóng. Các rối loạn mạn tính cho phép cơ thể có thời gian bù trừ, làm giảm mức độ thay đổi pH.
+
+Câu 146. Cả hai tình trạng tiêu chảy và dùng thuốc lợi tiểu đều có thể gây mất nước và rối loạn kiềm-toan. Điểm khác biệt chính về rối loạn kiềm-toan giữa hai tình trạng này là gì?
+A. Tiêu chảy gây nhiễm acid, lợi tiểu gây nhiễm kiềm.
+B. Tiêu chảy gây nhiễm kiềm, lợi tiểu gây nhiễm acid.
+C. Cả hai đều gây nhiễm acid.
+D. Cả hai đều gây nhiễm kiềm.
+Đáp án: A
+Giải thích: Tiêu chảy gây mất dịch ruột non và ruột già, vốn chứa nhiều bicarbonat, dẫn đến nhiễm acid chuyển hóa. Thuốc lợi tiểu (quai và thiazide) gây mất H+ và K+ qua nước tiểu, đồng thời gây co rút thể tích, dẫn đến nhiễm kiềm chuyển hóa.
+</script>
+
+<script type="text/babel">
+const { useState, useEffect, useRef } = React;
+
+function parseQuizData(text) {
+    const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+    const questions = [];
+    let currentQ = null;
+    let currentMode = 'question';
+
+    lines.forEach(line => {
+        const isQ = line.match(/^(?:Câu|Question)\s*(\d+)[^:\.\-]*[:\.\-]\s*(.*)/i);
+        const isOpt = line.match(/^([A-E])[\.\)\:\-\/]\s*(.*)/i);
+        const isAns = line.match(/^Đáp án\s*[:\.\-]?\s*([A-E])/i);
+
+        if (isQ && !isOpt && !isAns) {
+            if (currentQ) questions.push(currentQ);
+            currentQ = { id: isQ[1], question: isQ[2] || '', options: {}, answer: '' };
+            currentMode = 'question';
+        } else if (currentQ) {
+            if (isAns) {
+                currentQ.answer = isAns[1].toUpperCase();
+                currentMode = 'answer';
+            } else if (isOpt) {
+                currentQ.options[isOpt[1].toUpperCase()] = isOpt[2].trim();
+                currentMode = 'options';
+            } else if (!line.match(/^(TRẮC NGHIỆM|KHÍ MÁU|CHUYỂN HÓA|HÓA SINH|SẮT VÀ PORPHYRIN|ACID AMIN|ENZYM LÂM SÀNG|RỐI LOẠN|NƯỚC VÀ ĐIỆN GIẢI|TỤY, DẠ DÀY|VITAMIN|DẤU ẤN UNG THƯ|VIÊM KHỚP|THAI NGHÉN|NHI KHOA|LÃO KHOA|TIM MẠCH|THẬN|TIẾT NIỆU|PHẦN|Phần|BỆNH|SOẠN BY|TEAMDRCAT|\( Tài liệu|Tài liệu|Nghiêm cấm|\d+\.\d+|Mục|Chủ đề|Bảng|I\.|II\.|III\.|IV\.|V\.|VI\.|VII\.|VIII\.|Case|Tình huống|\[\.\.\.|Giải thích|Câu Hỏi Tổng Hợp)/i)) {
+                if (currentMode === 'question') {
+                    currentQ.question += (currentQ.question ? '\n' : '') + line;
+                } else if (currentMode === 'options') {
+                    const keys = Object.keys(currentQ.options);
+                    if (keys.length > 0) {
+                        const lastKey = keys[keys.length - 1];
+                        currentQ.options[lastKey] += '\n' + line;
+                    }
+                } 
+            }
+        }
+    });
+    if (currentQ) questions.push(currentQ);
+    return questions;
+}
+
+const playCorrectSound = () => {
+    try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        const ctx = new AudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(600, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(1200, ctx.currentTime + 0.1);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.15);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.15);
+    } catch (e) { console.error(e); }
+};
+
+const playIncorrectSound = () => {
+    try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        const ctx = new AudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(300, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(150, ctx.currentTime + 0.2);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.2);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.2);
+    } catch (e) { console.error(e); }
+};
+
+function App() {
+    const [appState, setAppState] = useState('intro');
+    const [questions, setQuestions] = useState([]);
+    const [currentIndex, setCurrentIndex] = useState(0);
+    const [answers, setAnswers] = useState({});
+    const [flagged, setFlagged] = useState(new Set());
+    const [timeRemaining, setTimeRemaining] = useState(0); // Sẽ được cập nhật tự động
+    const [showMatrix, setShowMatrix] = useState(false);
+    const [isPaused, setIsPaused] = useState(false);
+    const [isDarkMode, setIsDarkMode] = useState(false);
+    const [isSoundEnabled, setIsSoundEnabled] = useState(true);
+    
+    const scrollContainerRef = useRef(null);
+
+    useEffect(() => {
+        const rawData = document.getElementById('quizData').textContent || '';
+        const parsedQs = parseQuizData(rawData);
+        setQuestions(parsedQs);
+        setTimeRemaining(parsedQs.length * 60);
+    }, []);
+
+    useEffect(() => {
+        if (appState === 'result' && scrollContainerRef.current) {
+            scrollContainerRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    }, [appState]);
+
+    useEffect(() => {
+        let timer;
+        if (appState === 'quiz' && !isPaused && timeRemaining > 0) {
+            timer = setInterval(() => setTimeRemaining(p => p - 1), 1000);
+        } else if (timeRemaining <= 0 && appState === 'quiz') {
+            setAppState('result');
+        }
+        return () => clearInterval(timer);
+    }, [appState, timeRemaining, isPaused]);
+
+    useEffect(() => {
+        if (isDarkMode) document.documentElement.classList.add('dark');
+        else document.documentElement.classList.remove('dark');
+    }, [isDarkMode]);
+
+    const formatTime = (seconds) => {
+        const h = Math.floor(seconds / 3600);
+        const m = Math.floor((seconds % 3600) / 60);
+        const s = seconds % 60;
+        if (h > 0) return `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+        return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+    };
+
+    const startQuiz = () => {
+        if (questions.length === 0) {
+            alert("Lỗi tải dữ liệu câu hỏi.");
+            return;
+        }
+        setAppState('quiz');
+        setAnswers({});
+        setFlagged(new Set());
+        setTimeRemaining(questions.length * 60);
+        setCurrentIndex(0);
+        setIsPaused(false);
+    };
+
+    const restartQuiz = () => {
+        setAppState('intro');
+        setAnswers({});
+        setFlagged(new Set());
+        setTimeRemaining(questions.length * 60);
+        setCurrentIndex(0);
+        setShowMatrix(false);
+        if (scrollContainerRef.current) scrollContainerRef.current.scrollTo({ top: 0 });
+    };
+
+    const togglePause = () => {
+        if (appState === 'quiz') setIsPaused(!isPaused);
+    };
+
+    const handleSelectAnswer = (key) => {
+        if (answers[currentIndex] || appState !== 'quiz' || isPaused) return;
+        
+        const isCorrect = questions[currentIndex].answer === key;
+        if (isSoundEnabled) {
+            if (isCorrect) {
+                playCorrectSound();
+            } else {
+                playIncorrectSound();
+            }
+        }
+        
+        setAnswers(prev => ({ ...prev, [currentIndex]: key }));
+    };
+
+    const toggleFlag = () => {
+        const newFlagged = new Set(flagged);
+        if (newFlagged.has(currentIndex)) newFlagged.delete(currentIndex);
+        else newFlagged.add(currentIndex);
+        setFlagged(newFlagged);
+    };
+
+    const calculateScore = () => questions.reduce((acc, q, i) => (answers[i] === q.answer ? acc + 1 : acc), 0);
+
+    const getEncouragement = () => {
+        if (questions.length === 0) return null;
+        const score = calculateScore();
+        const percent = score / questions.length;
+        if (percent >= 0.9) return { title: "Kiến Thức Tuyệt Vời!", text: "Bạn nắm rất vững chuyên đề Hóa sinh. Chúc mừng bạn!", icon: "fa-vial-circle-check", color: "text-violet-700 dark:text-violet-300 bg-violet-100 dark:bg-violet-900/40 border-violet-300 dark:border-violet-700" };
+        if (percent >= 0.7) return { title: "Kết Quả Khá Tốt!", text: "Kiến thức của bạn hoạt động rất ổn định. Hãy xem lại vài câu sai nhé.", icon: "fa-check-circle", color: "text-teal-600 dark:text-teal-300 bg-teal-50 dark:bg-teal-900/40 border-teal-200 dark:border-teal-700" };
+        if (percent >= 0.5) return { title: "Cần Bổ Sung Thêm!", text: "Bạn cần nạp thêm kiến thức để xử lý các câu hỏi phức tạp hơn nhé!", icon: "fa-book-medical", color: "text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/40 border-amber-200 dark:border-amber-700" };
+        return { title: "Cần Cố Gắng Hơn!", text: "Đừng nản chí! Hãy ôn tập lại kỹ lý thuyết nhé!", icon: "fa-triangle-exclamation", color: "text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-900/40 border-red-200 dark:border-red-700" };
+    };
+
+    const renderQuizContent = () => {
+        if (isPaused) {
+            return (
+                <div className="bg-white dark:bg-slate-800 rounded-3xl p-16 text-center shadow-xl border border-slate-100 dark:border-slate-700 animate-in fade-in zoom-in duration-300 mt-10">
+                    <div className="w-24 h-24 bg-violet-50 dark:bg-violet-900/30 text-violet-600 dark:text-violet-400 rounded-full flex items-center justify-center mx-auto mb-8">
+                        <i className="fa-solid fa-pause text-5xl"></i>
+                    </div>
+                    <h2 className="text-3xl font-black text-slate-800 dark:text-slate-100 mb-4">Bài thi đang tạm dừng</h2>
+                    <button onClick={togglePause} className="bg-violet-600 text-white px-12 py-4 rounded-2xl font-bold text-xl shadow-lg shadow-violet-200 dark:shadow-none hover:bg-violet-700 transition-all">Tiếp tục ngay</button>
+                </div>
+            );
+        }
+
+        if (appState === 'result') {
+            const msg = getEncouragement();
+            return (
+                <div className="space-y-8 animate-in slide-in-from-bottom-8 duration-500 mt-4">
+                    <div className="bg-white dark:bg-slate-800 p-10 md:p-12 rounded-[2rem] text-center shadow-xl border border-slate-100 dark:border-slate-700 relative overflow-hidden">
+                        <div className="absolute top-0 left-0 w-full h-2 bg-slate-500"></div>
+                        <div className="w-24 h-24 bg-slate-500 text-white rounded-full flex items-center justify-center text-5xl mx-auto mb-6 shadow-lg border-4 border-slate-50 dark:border-slate-700">
+                            <i className="fa-solid fa-shield-halved text-4xl"></i>
+                        </div>
+                        <h2 className="text-3xl font-black text-slate-800 dark:text-slate-100 mb-6">Hoàn thành bài test!</h2>
+                        
+                        {msg && (
+                            <div className={`p-6 rounded-2xl border mb-8 flex flex-col items-center gap-2 ${msg.color}`}>
+                                <i className={`fa-solid ${msg.icon} text-4xl mb-1 opacity-80`}></i>
+                                <h3 className="text-xl font-black uppercase tracking-wide">{msg.title}</h3>
+                                <p className="text-base font-medium opacity-90 max-w-lg">{msg.text}</p>
+                            </div>
+                        )}
+                        
+                        <div className="flex flex-col items-center gap-1 mb-8">
+                            <div className="flex items-baseline gap-2">
+                                <span className="text-7xl font-black text-slate-900 dark:text-white tracking-tighter">{calculateScore()}</span>
+                                <span className="text-2xl font-bold text-slate-400 dark:text-slate-500">/ {questions.length}</span>
+                            </div>
+                            <p className="text-slate-400 font-bold uppercase tracking-widest text-xs">Điểm số của bạn</p>
+                        </div>
+                        
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+                            <div className="bg-green-50 dark:bg-green-900/30 p-3 rounded-xl border border-green-100 dark:border-green-800/50">
+                                <p className="text-[10px] font-black text-green-600 dark:text-green-400 uppercase mb-1">Đúng</p>
+                                <p className="text-xl font-black text-green-700 dark:text-green-300">{calculateScore()}</p>
+                            </div>
+                            <div className="bg-red-50 dark:bg-red-900/30 p-3 rounded-xl border border-red-100 dark:border-red-800/50">
+                                <p className="text-[10px] font-black text-red-600 dark:text-red-400 uppercase mb-1">Sai</p>
+                                <p className="text-xl font-black text-red-700 dark:text-red-300">{Object.keys(answers).length - calculateScore()}</p>
+                            </div>
+                            <div className="bg-slate-50 dark:bg-slate-700 p-3 rounded-xl border border-slate-200 dark:border-slate-600">
+                                <p className="text-[10px] font-black text-slate-500 dark:text-slate-400 uppercase mb-1">Bỏ qua</p>
+                                <p className="text-xl font-black text-slate-600 dark:text-slate-300">{questions.length - Object.keys(answers).length}</p>
+                            </div>
+                            <div className="bg-violet-50 dark:bg-violet-900/30 p-3 rounded-xl border border-violet-100 dark:border-violet-800/50">
+                                <p className="text-[10px] font-black text-violet-600 dark:text-violet-400 uppercase mb-1">Cờ</p>
+                                <p className="text-xl font-black text-violet-700 dark:text-violet-300">{flagged.size}</p>
+                            </div>
+                        </div>
+
+                        <div className="mt-8 mb-8 p-6 bg-slate-50 dark:bg-slate-900/30 rounded-2xl border border-slate-200 dark:border-slate-800/60 flex flex-col items-center gap-3">
+                            <div className="w-16 h-16 bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded-full flex items-center justify-center text-3xl shadow-sm mb-2">
+                                <i className="fa-solid fa-medal"></i>
+                            </div>
+                            <h3 className="text-xl font-black text-slate-800 dark:text-slate-300">Cảm ơn bạn đã hoàn thành bài thi!</h3>
+                            <p className="text-slate-700 dark:text-slate-200 font-medium text-center">Chúc bạn ôn tập thật tốt và đạt kết quả cao trong kỳ thi sắp tới.</p>
+                            <div className="mt-3 p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center gap-3 text-left w-full max-w-lg shadow-sm">
+                                <i className="fa-solid fa-file-pdf text-red-500 text-2xl"></i>
+                                <span className="text-sm font-medium text-slate-700 dark:text-slate-300 leading-snug">Bạn có thể tra cứu đáp án chi tiết ở file PDF do <strong>TEAMDRCAT</strong> biên soạn.</span>
+                            </div>
+                        </div>
+                        
+                        <button onClick={restartQuiz} className="w-full bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 dark:hover:bg-slate-600 text-white text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-slate-500/30 dark:shadow-none uppercase tracking-wide mb-3">
+                            <i className="fa-solid fa-rotate-right text-xl"></i> Làm lại bài test
+                        </button>
+                        <button onClick={() => { setAppState('review'); setCurrentIndex(0); }} className="w-full bg-violet-100 dark:bg-violet-900/40 hover:bg-violet-200 dark:hover:bg-violet-800/60 text-violet-700 dark:text-violet-300 text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all uppercase tracking-wide">
+                            <i className="fa-solid fa-eye text-xl"></i> Xem lại bài làm
+                        </button>
+                        
+                    </div>
+                </div>
+            );
+        }
+
+        if (appState === 'review') {
+            return (
+                <div className="space-y-6 animate-in fade-in duration-300">
+                    <div className="bg-orange-50 dark:bg-orange-900/30 p-4 rounded-2xl border border-orange-200 dark:border-orange-800/50 flex items-center justify-between shadow-sm sticky top-0 z-20">
+                        <h2 className="text-lg font-black text-orange-800 dark:text-orange-400 uppercase tracking-tight"><i className="fa-solid fa-list-check mr-2"></i> Danh sách tất cả câu hỏi</h2>
+                    </div>
+                    
+                    {questions.length > 0 && questions.map((q, index) => {
+                        const isSelected = !!answers[index];
+                        const isCorrect = answers[index] === q.answer;
+                        
+                        let qStatus = <span className="text-slate-500 dark:text-slate-400 font-bold text-sm"><i className="fa-solid fa-minus mr-1"></i>Chưa trả lời</span>;
+                        let qTagClass = "px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm bg-slate-400 dark:bg-slate-600";
+                        let qBoxClass = "bg-white dark:bg-slate-800 rounded-[1.5rem] shadow-sm border-2 p-6 md:p-8 relative overflow-hidden border-slate-200 dark:border-slate-700";
+
+                        if (isSelected) {
+                            if (isCorrect) {
+                                qStatus = <span className="text-green-600 dark:text-green-400 font-bold text-sm"><i className="fa-solid fa-check mr-1"></i>Đúng</span>;
+                                qTagClass = "px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm bg-green-500 dark:bg-green-600";
+                                qBoxClass = "bg-white dark:bg-slate-800 rounded-[1.5rem] shadow-sm border-2 p-6 md:p-8 relative overflow-hidden border-green-200 dark:border-green-800/60";
+                            } else {
+                                qStatus = <span className="text-red-600 dark:text-red-400 font-bold text-sm"><i className="fa-solid fa-xmark mr-1"></i>Sai</span>;
+                                qTagClass = "px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm bg-red-500 dark:bg-red-600";
+                                qBoxClass = "bg-white dark:bg-slate-800 rounded-[1.5rem] shadow-sm border-2 p-6 md:p-8 relative overflow-hidden border-red-200 dark:border-red-800/60";
+                            }
+                        }
+                        
+                        return (
+                            <div key={index} id={`review-q-${index}`} className={qBoxClass}>
+                                <div className="flex justify-between items-center mb-6">
+                                    <div className="flex items-center gap-3">
+                                        <span className={qTagClass}>Câu {q.id}</span>
+                                        {qStatus}
+                                    </div>
+                                </div>
+                                <h3 className="text-lg md:text-xl font-bold text-slate-800 dark:text-slate-100 leading-snug mb-6 whitespace-pre-wrap">{q.question}</h3>
+                                <div className="grid gap-3 mb-6">
+                                    {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                        const label = q.options[key];
+                                        if (!label) return null;
+                                        
+                                        const isUserChoice = answers[index] === key;
+                                        const isCorrectOption = q.answer === key;
+                                        
+                                        let btnClass = "w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-700 text-slate-500 dark:text-slate-400 opacity-70 grayscale";
+                                        let spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-2 border-slate-200 dark:border-slate-600";
+                                        
+                                        if (isCorrectOption) {
+                                            btnClass = "w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative bg-green-50 dark:bg-green-900/30 border-green-500 dark:border-green-600 text-green-800 dark:text-green-200 shadow-sm ring-1 ring-green-500";
+                                            spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 bg-green-500 dark:bg-green-600 text-white border-green-500 dark:border-green-600";
+                                        } else if (isUserChoice) {
+                                            btnClass = "w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative bg-red-50 dark:bg-red-900/30 border-red-500 dark:border-red-600 text-red-800 dark:text-red-200 shadow-sm";
+                                            spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 bg-red-500 dark:bg-red-600 text-white border-red-500 dark:border-red-600";
+                                        }
+                                        
+                                        return (
+                                            <div key={key} className={btnClass}>
+                                                <span className={spanClass}>{key}</span>
+                                                <span className="text-base font-medium leading-normal flex-1 pr-8 whitespace-pre-wrap">{label}</span>
+                                                {isCorrectOption && <i className="fa-solid fa-circle-check text-2xl text-green-500 dark:text-green-400 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                {isUserChoice && !isCorrectOption && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 dark:text-red-400 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                            </div>
+                                        );
+                                    })}
+                                </div>
+                            </div>
+                        );
+                    })}
+                </div>
+            );
+        }
+
+        const currentQ = questions[currentIndex];
+        const hasAnsweredCurrent = !!answers[currentIndex];
+        
+        return (
+            <div className="space-y-4">
+                {questions.length > 0 && (
+                    <div className="bg-white dark:bg-slate-800 rounded-[1.5rem] shadow-sm border border-slate-200 dark:border-slate-700 p-6 md:p-8 relative overflow-hidden">
+                        <div className="flex justify-between items-center mb-6">
+                            <div className="flex items-center gap-2">
+                                <span className="bg-violet-600 dark:bg-violet-700 text-white px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest shadow-sm">Câu {currentQ ? currentQ.id : ''}</span>
+                                <span className="text-slate-400 font-bold text-xs tracking-widest uppercase">/ {questions.length}</span>
+                            </div>
+                            <button onClick={toggleFlag} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border ${flagged.has(currentIndex) ? 'bg-orange-50 dark:bg-orange-900/40 border-orange-400 text-orange-600 dark:text-orange-400' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-600 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300'}`}>
+                                <i className="fa-solid fa-flag text-sm"></i>
+                                <span className="hidden sm:inline">Đánh dấu</span>
+                            </button>
+                        </div>
+                        <h3 className="text-lg md:text-xl font-bold text-slate-800 dark:text-slate-100 leading-snug mb-6 whitespace-pre-wrap">{currentQ ? currentQ.question : ''}</h3>
+                        <div className="grid gap-3">
+                            {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                const label = currentQ ? currentQ.options[key] : null;
+                                if (!label) return null;
+                                
+                                const isSelected = answers[currentIndex] === key;
+                                const isCorrect = currentQ.answer === key;
+                                const showAnswerState = hasAnsweredCurrent;
+                                
+                                let btnClass = "group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-800 hover:border-violet-300 dark:hover:border-violet-600 hover:bg-violet-50/50 dark:hover:bg-violet-900/20";
+                                let spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-2 border-slate-200 dark:border-slate-600 group-hover:bg-violet-600 dark:group-hover:bg-violet-700 group-hover:text-white group-hover:border-violet-600 dark:group-hover:border-violet-700";
+                                
+                                if (showAnswerState) {
+                                    if (isCorrect) {
+                                        btnClass = "group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative bg-green-50 dark:bg-green-900/30 border-green-500 dark:border-green-600 text-green-800 dark:text-green-200 shadow-sm";
+                                        spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-green-500 dark:bg-green-600 text-white border-green-500 dark:border-green-600";
+                                    } else if (isSelected) {
+                                        btnClass = "group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative bg-red-50 dark:bg-red-900/30 border-red-500 dark:border-red-600 text-red-800 dark:text-red-200 shadow-sm";
+                                        spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-red-500 dark:bg-red-600 text-white border-red-500 dark:border-red-600";
+                                    } else {
+                                        btnClass = "group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative border-slate-200 dark:border-slate-700 bg-violet-50 dark:bg-slate-800 text-slate-500 dark:text-slate-500 opacity-50 grayscale";
+                                        spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-slate-200 dark:bg-slate-700 text-slate-400 dark:text-slate-500 border-slate-200 dark:border-slate-700";
+                                    }
+                                }
+                                
+                                return (
+                                    <button key={key} onClick={() => handleSelectAnswer(key)} disabled={showAnswerState} className={btnClass}>
+                                        <span className={spanClass}>{key}</span>
+                                        <span className="text-base font-medium leading-normal flex-1 pr-8 whitespace-pre-wrap dark:text-slate-300">{label}</span>
+                                        {showAnswerState && isCorrect && <i className="fa-solid fa-circle-check text-2xl text-green-500 dark:text-green-400 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                        {showAnswerState && isSelected && !isCorrect && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 dark:text-red-400 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                    </button>
+                                );
+                            })}
+                        </div>
+                    </div>
+                )}
+
+                {questions.length > 0 && (
+                    <div className="flex items-center justify-between gap-4 pt-4 pb-20 md:pb-4">
+                        <button onClick={() => setCurrentIndex(p => Math.max(0, p - 1))} disabled={currentIndex === 0} className="flex-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-6 py-3.5 rounded-xl font-bold text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 disabled:opacity-0 transition-all flex items-center justify-center gap-2 uppercase tracking-wide text-xs">
+                            <i className="fa-solid fa-chevron-left text-sm"></i> 
+                            <span className="hidden sm:inline">Câu trước</span>
+                        </button>
+                        <button onClick={() => setCurrentIndex(p => Math.min(questions.length - 1, p + 1))} disabled={currentIndex === questions.length - 1} className="flex-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-6 py-3.5 rounded-xl font-bold text-slate-800 dark:text-slate-200 hover:bg-violet-50 dark:hover:bg-slate-700 transition-all shadow-sm flex items-center justify-center gap-2 uppercase tracking-wide text-xs">
+                            <span className="hidden sm:inline">Câu tiếp</span> 
+                            <i className="fa-solid fa-chevron-right text-sm"></i>
+                        </button>
+                    </div>
+                )}
+            </div>
+        );
+    };
+
+    if (appState === 'intro') {
+        return (
+            <div className="min-h-screen bg-violet-50 dark:bg-slate-900 flex flex-col items-center justify-center p-4">
+                <div className="absolute top-4 right-4 z-50 flex gap-2">
+                    <button onClick={() => setIsSoundEnabled(!isSoundEnabled)} className="p-3 bg-white dark:bg-slate-800 shadow-md rounded-full hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors text-slate-600 dark:text-slate-300">
+                        {isSoundEnabled ? <i className="fa-solid fa-volume-high text-xl text-teal-500"></i> : <i className="fa-solid fa-volume-xmark text-xl text-slate-400"></i>}
+                    </button>
+                    <button onClick={() => setIsDarkMode(!isDarkMode)} className="p-3 bg-white dark:bg-slate-800 shadow-md rounded-full hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors text-slate-600 dark:text-slate-300">
+                        {isDarkMode ? <i className="fa-solid fa-sun text-xl text-amber-500"></i> : <i className="fa-solid fa-moon text-xl text-violet-500"></i>}
+                    </button>
+                </div>
+                <div className="max-w-2xl w-full bg-white dark:bg-slate-800 rounded-3xl shadow-2xl overflow-hidden border border-slate-100 dark:border-slate-700">
+                    <div className="bg-violet-600 p-10 flex flex-col items-center text-white text-center">
+                        <div className="bg-white/20 p-6 rounded-full mb-5 shadow-inner">
+                            <i className="fa-solid fa-lungs text-5xl text-white"></i>
+                        </div>
+                        <h1 className="text-3xl md:text-4xl font-extrabold uppercase tracking-tight mb-2">HÓA SINH LÂM SÀNG</h1>
+                        <p className="text-violet-100 text-lg font-medium opacity-90 tracking-wide">CHUYÊN ĐỀ: KHÍ MÁU & KIỀM TOAN</p>
+                    </div>
+                    <div className="p-10">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                            <div className="flex items-center gap-4 bg-violet-50 dark:bg-slate-700/50 p-5 rounded-2xl border border-slate-200 dark:border-slate-600 shadow-sm">
+                                <div className="bg-violet-100 dark:bg-violet-900/50 p-3 rounded-xl text-violet-600 dark:text-violet-400"><i className="fa-solid fa-list-check text-2xl"></i></div>
+                                <div><p className="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase">Tổng câu hỏi</p><p className="text-2xl font-black text-slate-800 dark:text-slate-100">{questions.length}</p></div>
+                            </div>
+                            <div className="flex items-center gap-4 bg-violet-50 dark:bg-slate-700/50 p-5 rounded-2xl border border-slate-200 dark:border-slate-600 shadow-sm">
+                                <div className="bg-orange-100 dark:bg-orange-900/50 p-3 rounded-xl text-orange-600 dark:text-orange-400"><i className="fa-regular fa-clock text-2xl"></i></div>
+                                <div><p className="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase">Thời gian</p><p className="text-2xl font-black text-slate-800 dark:text-slate-100">{questions.length} Phút</p></div>
+                            </div>
+                        </div>
+                        <div className="bg-violet-50 dark:bg-violet-900/30 rounded-2xl p-6 mb-10 border border-violet-200 dark:border-violet-800/50 flex items-start gap-4 text-violet-800 dark:text-violet-300">
+                            <i className="fa-solid fa-circle-exclamation shrink-0 mt-1 text-xl"></i>
+                            <div className="text-sm leading-relaxed">
+                                <p className="font-bold mb-1">Hướng dẫn làm bài:</p>
+                                <ul className="list-disc pl-5 space-y-1">
+                                    <li>Kết quả đúng/sai sẽ hiển thị <strong className="text-violet-900 dark:text-violet-400">ngay lập tức</strong> khi chọn.</li>
+                                    <li>Khi đã chọn, bạn <strong className="text-violet-900 dark:text-violet-400">không thể thay đổi</strong> đáp án của câu đó.</li>
+                                    <li>Sử dụng nút <strong className="text-violet-900 dark:text-violet-400">Đánh dấu cờ</strong> để lưu lại những câu khó.</li>
+                                    <li>Được biên soạn bởi <strong className="text-violet-900 dark:text-violet-400">TEAMDRCAT</strong> dựa trên kiến thức Y Hà Nội.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button onClick={startQuiz} className="w-full bg-violet-600 hover:bg-violet-700 dark:bg-violet-700 dark:hover:bg-violet-600 text-white text-xl font-bold py-5 rounded-2xl transition-all shadow-lg hover:shadow-violet-600/40 flex items-center justify-center gap-3 uppercase tracking-wide">
+                            <i className="fa-solid fa-play text-xl"></i> Bắt đầu làm bài
+                        </button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
+    return (
+        <div className="min-h-screen bg-violet-50 dark:bg-slate-900 flex flex-col md:flex-row">
+            {showMatrix && <div className="fixed inset-0 bg-slate-900/60 z-20 md:hidden backdrop-blur-sm" onClick={() => setShowMatrix(false)}></div>}
+            
+            <aside className={`fixed md:sticky top-0 right-0 h-screen w-[360px] md:w-[450px] bg-white dark:bg-slate-800 border-l border-slate-200 dark:border-slate-700 z-30 flex flex-col transition-transform duration-300 ${showMatrix ? 'translate-x-0' : 'translate-x-full md:translate-x-0'} md:order-2 shadow-2xl md:shadow-none`}>
+                <div className="p-6 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center bg-white dark:bg-slate-800 sticky top-0">
+                    <h2 className="font-black text-slate-800 dark:text-slate-100 flex items-center gap-2 uppercase tracking-tighter text-lg"><i className="fa-solid fa-book-open text-xl text-violet-600 dark:text-violet-500"></i> Danh sách câu hỏi</h2>
+                    <button className="md:hidden text-slate-400 p-2 bg-slate-100 dark:bg-slate-700 rounded-full hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors" onClick={() => setShowMatrix(false)}><i className="fa-solid fa-xmark text-xl"></i></button>
+                </div>
+                <div className="flex-1 overflow-y-auto p-6 custom-scrollbar grid grid-cols-6 gap-3 content-start">
+                    {questions.map((q, i) => {
+                        let navBtnClass = "h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 bg-violet-50 dark:bg-slate-700 text-slate-400 border-slate-200 dark:border-slate-600 dark:text-slate-300";
+                        if (!!answers[i]) {
+                            if (answers[i] === q.answer) {
+                                navBtnClass = "h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 bg-green-100 dark:bg-green-900/50 text-green-700 dark:text-green-300 border-green-300 dark:border-green-700";
+                            } else {
+                                navBtnClass = "h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 bg-red-100 dark:bg-red-900/50 text-red-700 dark:text-red-300 border-red-300 dark:border-red-700";
+                            }
+                        }
+                        if (currentIndex === i && appState !== 'review') {
+                            navBtnClass += " ring-2 ring-violet-500 ring-offset-2 dark:ring-offset-slate-800";
+                        }
+                        if (flagged.has(i)) {
+                            navBtnClass += " !border-orange-400 dark:!border-orange-500 !bg-orange-50 dark:!bg-orange-900/30 text-orange-600 dark:text-orange-400";
+                        }
+                        return (
+                            <button 
+                                key={i} 
+                                onClick={() => { 
+                                    if (appState === 'review') { 
+                                        const target = document.getElementById(`review-q-${i}`); 
+                                        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' }); 
+                                    } else { 
+                                        setCurrentIndex(i); 
+                                    } 
+                                    if (window.innerWidth < 768) setShowMatrix(false); 
+                                }} 
+                                className={navBtnClass}
+                            >
+                                {i + 1}
+                                {flagged.has(i) && <div className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-orange-500 rounded-full border-2 border-white dark:border-slate-800 shadow-sm"></div>}
+                            </button>
+                        );
+                    })}
+                </div>
+                <div className="p-6 border-t border-slate-200 dark:border-slate-700 bg-violet-50 dark:bg-slate-800/50">
+                    {appState === 'quiz' ? (
+                        <button onClick={() => setAppState('result')} className="w-full bg-violet-700 dark:bg-violet-600 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-violet-800 dark:hover:bg-violet-700 transition-colors"><i className="fa-solid fa-paper-plane text-lg"></i> Nộp bài</button>
+                    ) : (
+                        <button onClick={restartQuiz} className="w-full bg-violet-600 dark:bg-violet-700 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-violet-700 dark:hover:bg-violet-600 transition-colors"><i className="fa-solid fa-rotate-right text-lg"></i> Làm lại từ đầu</button>
+                    )}
+                </div>
+            </aside>
+
+            <main className="flex-1 flex flex-col h-screen md:order-1 overflow-hidden">
+                <header className="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 px-6 py-4 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                    <div className="flex items-center gap-4">
+                        <div className="w-12 h-12 bg-violet-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-violet-200 dark:shadow-none"><i className="fa-solid fa-lungs text-2xl"></i></div>
+                        <div className="hidden sm:block"><h1 className="text-sm font-black text-slate-800 dark:text-slate-100 uppercase tracking-tight">HSLS KHÍ MÁU VÀ KIỀM TOAN</h1><p className="text-[11px] text-slate-500 dark:text-slate-400 font-bold uppercase tracking-widest">Tài liệu bởi TeamDrCat</p></div>
+                    </div>
+                    <div className="flex items-center gap-2 sm:gap-4">
+                        <button onClick={() => setIsSoundEnabled(!isSoundEnabled)} className="p-3 bg-slate-100 dark:bg-slate-700 rounded-2xl hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors text-slate-600 dark:text-slate-300">
+                            {isSoundEnabled ? <i className="fa-solid fa-volume-high text-xl text-teal-500"></i> : <i className="fa-solid fa-volume-xmark text-xl text-slate-400"></i>}
+                        </button>
+                        <button onClick={() => setIsDarkMode(!isDarkMode)} className="p-3 bg-slate-100 dark:bg-slate-700 rounded-2xl hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors text-slate-600 dark:text-slate-300">
+                            {isDarkMode ? <i className="fa-solid fa-sun text-xl text-amber-500"></i> : <i className="fa-solid fa-moon text-xl text-violet-500"></i>}
+                        </button>
+                        {appState === 'quiz' && (
+                            <React.Fragment>
+                                <div className={`px-5 py-2.5 rounded-2xl font-mono text-xl font-black border-2 flex items-center gap-2 ${timeRemaining < 300 ? 'bg-red-50 dark:bg-red-900/30 border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 animate-pulse' : 'bg-violet-50 dark:bg-slate-700 border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200'}`}>
+                                    <i className="fa-regular fa-clock text-xl"></i> {formatTime(timeRemaining)}
+                                </div>
+                                <button onClick={togglePause} className="p-3 bg-slate-100 dark:bg-slate-700 rounded-2xl hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors text-violet-600 dark:text-violet-400">
+                                    {isPaused ? <i className="fa-solid fa-play text-xl"></i> : <i className="fa-solid fa-pause text-xl"></i>}
+                                </button>
+                            </React.Fragment>
+                        )}
+                        {appState === 'review' && <div className="px-5 py-2.5 rounded-2xl font-bold bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-400 flex items-center gap-2"><i className="fa-solid fa-eye text-lg"></i> <span className="hidden sm:inline">Chế độ xem lại</span></div>}
+                        <button className="md:hidden bg-slate-100 dark:bg-slate-700 text-violet-600 dark:text-violet-400 px-4 py-3 font-bold rounded-2xl flex items-center gap-2" onClick={() => setShowMatrix(true)}><i className="fa-solid fa-bars text-lg"></i></button>
+                    </div>
+                </header>
+
+                <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar">
+                    <div className="max-w-4xl mx-auto w-full pb-8">
+                        {renderQuizContent()}
+                    </div>
+                </div>
+            </main>
+        </div>
+    );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
+</script>
+</body>
+</html>
